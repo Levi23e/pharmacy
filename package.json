@@ -1,0 +1,10 @@
+{
+  "name": "medlife-pharmacy",
+  "version": "2.0.0",
+  "description": "MedLife Pharmacy prototype with a local SQLite database",
+  "main": "server.js",
+  "scripts": { "start": "node --disable-warning=ExperimentalWarning server.js" },
+  "engines": { "node": ">=22.13" },
+  "license": "UNLICENSED",
+  "private": true
+}

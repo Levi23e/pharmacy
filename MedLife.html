@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MedLife Pharmacy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap">
+<style>
+:root{--blue:#1257d6;--navy:#0b2a63;--sky:#e8f0fe;--line:#d6e2f7;--mut:#5a6b8c;--bg:#f6f9ff;--ok:#1a8f5a;--warn:#c27a00;--bad:#c93a3a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;font:400 16px/1.55 "Plus Jakarta Sans",system-ui,Segoe UI,sans-serif;color:var(--navy);background:#fff}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #7aa7ff;outline-offset:2px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.bar{max-width:1100px;margin:auto;padding:12px 20px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.25rem;display:flex;align-items:center;gap:8px;color:var(--navy)}
+.logo i{width:28px;height:28px;border-radius:8px;background:var(--blue);display:grid;place-items:center;color:#fff;font-style:normal;font-size:20px;line-height:1}
+nav{margin-left:auto;display:flex;gap:6px}
+nav a{padding:8px 16px;border-radius:99px;color:var(--navy);text-decoration:none;font-weight:700;font-size:.95rem}
+nav a.on{background:var(--blue);color:#fff}
+main{max-width:1100px;margin:auto;padding:0 20px 60px}
+.btn{border:0;background:var(--blue);color:#fff;padding:10px 18px;border-radius:10px;font-weight:700}
+.btn.ghost{background:var(--sky);color:var(--blue)}
+.btn.sm{padding:6px 12px;font-size:.85rem}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.hero{background:var(--blue);color:#fff;margin:0 -20px;padding:56px 20px 64px;border-radius:0 0 28px 28px}
+.hero>div{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;margin:0 0 14px;font-weight:800;letter-spacing:-.02em}
+.hero p{margin:0 0 22px;max-width:46ch;color:#dbe7ff}
+.search{display:flex;background:#fff;border-radius:12px;padding:5px;max-width:480px}
+.search input{flex:1;border:0;padding:10px 12px;outline:0;background:none;min-width:0}
+.facts{background:#fff;color:var(--navy);border-radius:18px;padding:20px 22px;display:grid;gap:10px;font-size:.95rem}
+.facts b{display:block;font-size:.8rem;color:var(--mut);font-weight:500}
+h2{font-size:1.5rem;margin:40px 0 14px;letter-spacing:-.01em}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chip{border:1px solid var(--line);background:#fff;padding:6px 14px;border-radius:99px;font-weight:500;font-size:.9rem}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.shop{display:grid;grid-template-columns:1fr 300px;gap:24px;align-items:start}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fff;display:flex;flex-direction:column;gap:6px}
+.card .ic{width:44px;height:44px;border-radius:12px;background:var(--sky);display:grid;place-items:center;font-size:22px}
+.card h3{margin:6px 0 0;font-size:1rem;line-height:1.3}
+.muted{color:var(--mut);font-size:.85rem}
+.price{font-weight:800;font-size:1.1rem}
+.tag{display:inline-block;padding:2px 9px;border-radius:99px;font-size:.75rem;font-weight:700}
+.t-ok{background:#e3f6ec;color:var(--ok)}.t-warn{background:#fff1d6;color:var(--warn)}.t-bad{background:#fde6e6;color:var(--bad)}.t-rx{background:var(--sky);color:var(--blue)}
+.cart{border:1px solid var(--line);border-radius:14px;padding:18px;position:sticky;top:90px;background:var(--bg)}
+.cart h3{margin:0 0 10px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.tot{display:flex;justify-content:space-between;font-weight:800;margin:12px 0}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.how div{background:var(--sky);padding:18px;border-radius:14px}
+.how b{display:block;margin-bottom:4px}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:.85rem;padding:20px;text-align:center}
+/* staff */
+.login{max-width:380px;margin:60px auto;border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--bg)}
+.login label,.form label{display:block;font-weight:700;font-size:.85rem;margin:12px 0 4px}
+input,select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.tabs{display:flex;gap:6px;margin:24px 0 8px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{border:0;background:none;padding:10px 16px;font-weight:700;color:var(--mut);border-bottom:3px solid transparent;white-space:nowrap}
+.tabs button.on{color:var(--blue);border-color:var(--blue)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.stat{background:var(--sky);border-radius:14px;padding:16px}
+.stat b{font-size:1.7rem;display:block;line-height:1.2}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{border:1px solid var(--line);border-radius:14px;padding:18px}
+.panel h3{margin:0 0 8px;font-size:1.05rem}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th{text-align:left;color:var(--mut);font-weight:700;font-size:.8rem;padding:8px;border-bottom:2px solid var(--line)}
+td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tool{display:flex;gap:10px;margin:14px 0;flex-wrap:wrap}.tool input{max-width:300px}
+.bars{display:flex;align-items:flex-end;gap:6px;height:180px;padding:10px 0;border-bottom:2px solid var(--line)}
+.bars div{flex:1;background:var(--blue);border-radius:6px 6px 0 0;min-height:3px;position:relative}
+.bars div:hover::after{content:attr(data-t);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;padding:2px 8px;border-radius:6px;font-size:.75rem;white-space:nowrap}
+.receipt{background:#fff;border:2px dashed var(--line);border-radius:12px;padding:16px;font-size:.9rem;margin-top:12px}
+dialog{border:0;border-radius:16px;padding:24px;width:min(420px,92vw);color:var(--navy)}
+dialog::backdrop{background:rgba(11,42,99,.45)}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 20px;border-radius:12px;z-index:20;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+.hide{display:none!important}
+@media(max-width:800px){.hero>div,.shop,.two,.how{grid-template-columns:1fr}.cart{position:static}nav{margin-left:0;width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <div class="logo"><i>+</i>MedLife Pharmacy</div>
+  <nav><a href="#shop" id="n-shop">Shop</a><a href="#staff" id="n-staff">Log in</a></nav>
+</div></header>
+<main>
+
+<section id="v-shop">
+  <div class="hero"><div>
+    <div>
+      <h1>Know it’s in stock before you walk in.</h1>
+      <p>Check live availability of medicines, vitamins and medical equipment at our Almaty pharmacy, then reserve for pickup.</p>
+      <div class="search"><input id="q" type="search" placeholder="Search medicines, e.g. ibuprofen" aria-label="Search medicines"><button class="btn" onclick="document.getElementById('grid').scrollIntoView({behavior:'smooth'})">Search</button></div>
+    </div>
+    <div class="facts">
+      <div><b>Location</b>Almaty, Kazakhstan</div>
+      <div><b>Products</b>500+ medicines and health products</div>
+      <div><b>Service</b>Average checkout under 3 minutes</div>
+    </div>
+  </div></div>
+
+  <h2>Browse products</h2>
+  <div class="chips" id="chips"></div>
+  <div class="shop">
+    <div class="grid" id="grid"></div>
+    <aside class="cart"><h3>Your pickup list</h3><div id="cart"></div></aside>
+  </div>
+
+  <h2>How pickup works</h2>
+  <div class="how">
+    <div><b>Choose</b>Add in-stock products to your pickup list.</div>
+    <div><b>Reserve</b>We set your items aside at the counter.</div>
+    <div><b>Collect</b>Pay and pick up. Prescription items need your prescription.</div>
+  </div>
+</section>
+
+<section id="v-staff" class="hide">
+  <div id="login" class="login">
+    <h2 style="margin-top:0">Log in to MedLife</h2>
+    <p class="muted">Use your MedLife account email and password.</p>
+    <form onsubmit="signIn(event)" novalidate>
+      <label for="em">Email</label><input id="em" type="email" autocomplete="username" placeholder="name@kbtu.kz">
+      <label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password">
+      <p id="err" class="hide" role="alert" style="color:var(--bad);font-size:.9rem;margin:10px 0 0"></p>
+      <p><button class="btn" style="width:100%" type="submit">Log in</button></p>
+    </form>
+    <p class="muted" style="margin-bottom:0">Prototype accounts: manager@kbtu.kz and staff1@kbtu.kz to staff4@kbtu.kz.</p>
+  </div>
+
+  <div id="portal" class="hide">
+    <div class="tool" style="justify-content:space-between;align-items:center;margin-bottom:0">
+      <h2 style="margin:24px 0 0" id="hello"></h2>
+      <button class="btn ghost sm" onclick="signOut()">Log out</button>
+    </div>
+    <div class="tabs" id="tabs"></div>
+    <div id="tab"></div>
+  </div>
+</section>
+</main>
+<footer>MedLife Pharmacy prototype · Fictional business created for an academic project<br><span id="dbs"></span></footer>
+
+<dialog id="dlg"><form method="dialog" class="form" id="f" onsubmit="return false">
+  <h3 id="dt" style="margin-top:0">Medicine</h3>
+  <label for="f-name">Name</label><input id="f-name" required>
+  <label for="f-cat">Category</label><select id="f-cat"></select>
+  <label for="f-price">Price (KZT)</label><input id="f-price" type="number" min="0" required>
+  <label for="f-qty">Quantity</label><input id="f-qty" type="number" min="0" required>
+  <label for="f-min">Minimum stock level</label><input id="f-min" type="number" min="0" required>
+  <label for="f-exp">Expiry date</label><input id="f-exp" type="date" required>
+  <label><input id="f-rx" type="checkbox" style="width:auto"> Prescription required</label>
+  <p style="display:flex;gap:10px;margin-bottom:0"><button class="btn" onclick="saveMed()">Save medicine</button><button class="btn ghost" onclick="dlg.close()">Cancel</button></p>
+</form></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const $=s=>document.querySelector(s),fmt=n=>Number(n).toLocaleString('en-US').replace(/,/g,' ')+' ₸';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CATS=['Pain relief','Cold & flu','Vitamins','Digestive','Medical equipment','Prescription'];
+const ICON={'Pain relief':'💊','Cold & flu':'🤧','Vitamins':'🍊','Digestive':'🫧','Medical equipment':'🩺','Prescription':'📋'};
+const today=new Date();today.setHours(0,0,0,0);
+const iso=d=>{const x=new Date(today);x.setDate(x.getDate()+d);return x.toLocaleDateString('sv-SE')};
+const days=e=>Math.round((new Date(e+'T00:00:00')-today)/864e5);
+let meds=[],daily=[],cart={},cat='All',user=null,token=null,tab='Dashboard',line=[],receipt=null,period='Daily',editId=null,shopQ='',invQ='';
+try{token=sessionStorage.getItem('ml_token')}catch(e){}
+const dlg=$('#dlg');$('#f-cat').innerHTML=CATS.map(c=>`<option>${c}</option>`).join('');
+const status=m=>m.qty===0?['Out of stock','t-bad']:m.qty<=m.min?['Low stock','t-warn']:['In stock','t-ok'];
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2600)}
+function setStatus(t){$('#dbs').textContent=t}
+
+/* In-browser backend: replaces the Node server. Data is saved in this browser (localStorage). */
+const Local=(()=>{
+  const KEY='medlife_db_v1',SKEY='ml_sessions',DEFAULT_PASSWORD='medlife12345',SESSION_MS=8*3600e3;
+  const enc=new TextEncoder(),hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+  let mem=null;const tries=new Map();
+  const fail=(status,msg)=>{throw{status,msg}};
+  const norm=e=>String(e||'').trim().toLowerCase();
+  const dayOff=n=>{const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+n);return d.toLocaleDateString('sv-SE')};
+  async function hashPw(pw,salt){
+    if(window.crypto&&crypto.subtle){
+      const k=await crypto.subtle.importKey('raw',enc.encode(pw),'PBKDF2',false,['deriveBits']);
+      return hex(await crypto.subtle.deriveBits({name:'PBKDF2',salt:enc.encode(salt),iterations:100000,hash:'SHA-256'},k,256))}
+    let h=5381;const s=salt+pw;for(let i=0;i<s.length;i++)h=((h*33)^s.charCodeAt(i))>>>0;return 'x'+h.toString(16)}
+  const rnd=n=>hex(crypto.getRandomValues(new Uint8Array(n)));
+  async function seed(){
+    const CATS=['Pain relief','Cold & flu','Vitamins','Digestive','Medical equipment','Prescription'];
+    const M=[['Paracetamol 500 mg',0,320,140,30,400,0],['Ibuprofen 200 mg',0,540,12,30,200,0],['Citramon tablets',0,280,60,20,300,0],
+      ['Strepsils lozenges',1,1450,45,15,500,0],['Nasal spray Otrivin',1,1890,8,10,45,0],['Ascorbic acid 1000 mg',2,2300,70,20,600,0],
+      ['Vitamin D3 2000 IU',2,3200,6,15,700,0],['Omega-3 capsules',2,5400,28,10,60,0],['Activated charcoal',3,250,90,25,800,0],
+      ['Probiotic Linex',3,3900,20,10,25,0],['Digital thermometer',4,4200,18,5,900,0],['Blood pressure monitor',4,21500,4,5,1500,0],
+      ['Amoxicillin 500 mg',5,1850,35,15,350,1],['Omeprazole 20 mg',5,1200,22,15,15,1]];
+    const db={accounts:[],meds:[],nextId:1,sales:[],lines:[],carts:{}};
+    for(const[e,n,r]of[['manager@kbtu.kz','Manager','Manager'],['staff1@kbtu.kz','Aigerim','Pharmacist'],['staff2@kbtu.kz','Daniyar','Pharmacist'],['staff3@kbtu.kz','Madina','Pharmacist'],['staff4@kbtu.kz','Timur','Pharmacist']]){
+      const salt=rnd(16);db.accounts.push({email:e,name:n,role:r,salt,hash:await hashPw(DEFAULT_PASSWORD,salt)})}
+    M.forEach(a=>db.meds.push({id:db.nextId++,name:a[0],cat:CATS[a[1]],price:a[2],qty:a[3],min:a[4],exp:dayOff(a[5]),rx:!!a[6]}));
+    for(let i=29;i>=1;i--){const date=dayOff(-i),dow=new Date(date+'T00:00:00').getDay();
+      db.sales.push({no:1000+(30-i),date,total:180000+((i*7919)%9)*21000+(dow%6===0?-40000:0),by:'history'})}
+    return db}
+  async function load(){
+    let raw=null;try{raw=localStorage.getItem(KEY)}catch(e){}
+    if(raw){try{return JSON.parse(raw)}catch(e){}}
+    if(mem)return mem;
+    const db=await seed();save(db);return db}
+  function save(db){mem=db;try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){}}
+  function sessions(){try{return JSON.parse(sessionStorage.getItem(SKEY)||'{}')}catch(e){return{}}}
+  function putSessions(s){try{sessionStorage.setItem(SKEY,JSON.stringify(s))}catch(e){}}
+  let memSess={};
+  const getS=()=>{const s=sessions();return Object.keys(s).length?s:memSess};
+  const setS=s=>{memSess=s;putSessions(s)};
+  function auth(db,token,need){
+    const s=getS()[token];if(!s||s.exp<Date.now())fail(401,'Your session has expired. Log in again.');
+    const u=db.accounts.find(a=>a.email===s.email);if(!u)fail(401,'Account not found.');
+    if(need==='staff'&&!['Manager','Pharmacist'].includes(u.role))fail(403,'Staff access only.');
+    if(need==='Manager'&&u.role!=='Manager')fail(403,'Only managers can do this.');
+    return u}
+  const pub=u=>({email:u.email,name:u.name,role:u.role});
+  function cleanMed(o){
+    const CATS=['Pain relief','Cold & flu','Vitamins','Digestive','Medical equipment','Prescription'];
+    const name=String(o.name||'').trim();
+    if(!name||name.length>100)fail(400,'Enter a medicine name (up to 100 characters).');
+    if(!CATS.includes(o.cat))fail(400,'Choose a category.');
+    const price=Number(o.price),qty=Number(o.qty),min=Number(o.min);
+    if(![price,qty,min].every(Number.isFinite)||price<0||qty<0||min<0||!Number.isInteger(qty)||!Number.isInteger(min))
+      fail(400,'Price, quantity and minimum stock must be whole, non-negative numbers.');
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(o.exp))fail(400,'Enter a valid expiry date.');
+    return{name,cat:o.cat,price,qty,min,exp:o.exp,rx:!!o.rx}}
+  async function call(path,method,b,token){
+    const parts=path.split('/').filter(Boolean),r=parts[0],db=await load();
+    if(r==='login'&&method==='POST'){
+      const email=norm(b.email),t=tries.get(email)||{n:0,until:0};
+      if(t.until>Date.now())fail(429,'Too many attempts. Wait a minute and try again.');
+      const a=db.accounts.find(x=>x.email===email);
+      const ok=!!a&&typeof b.password==='string'&&await hashPw(b.password,a.salt)===a.hash;
+      if(!ok){t.n++;if(t.n>=5){t.until=Date.now()+60e3;t.n=0}tries.set(email,t);fail(401,'Email or password is incorrect. Check both and try again.')}
+      tries.delete(email);const tk=rnd(24),s=getS();s[tk]={email,exp:Date.now()+SESSION_MS};setS(s);
+      return{token:tk,user:pub(a)}}
+    if(r==='logout'&&method==='POST'){const s=getS();delete s[token];setS(s);return{ok:true}}
+    if(r==='me'&&method==='GET')return{user:pub(auth(db,token))};
+    if(r==='meds'){
+      if(method==='GET'&&parts.length===1)return db.meds.map(m=>({...m}));
+      if(method==='POST'&&parts.length===1){auth(db,token,'staff');const m={id:db.nextId++,...cleanMed(b)};db.meds.push(m);save(db);return{...m}}
+      const med=parts.length>=2?db.meds.find(m=>m.id===+parts[1]):null;
+      if(parts.length>=2&&!med)fail(404,'Medicine not found.');
+      if(method==='PUT'&&parts.length===2){auth(db,token,'staff');Object.assign(med,cleanMed(b));save(db);return{...med}}
+      if(method==='DELETE'&&parts.length===2){auth(db,token,'Manager');db.meds=db.meds.filter(m=>m.id!==med.id);
+        for(const e in db.carts)delete db.carts[e][med.id];save(db);return{ok:true}}
+      if(method==='POST'&&parts[2]==='restock'){auth(db,token,'staff');const n=Number(b.amount);
+        if(!Number.isInteger(n)||n<1||n>10000)fail(400,'Enter a delivery amount between 1 and 10000.');
+        med.qty+=n;save(db);return{...med}}}
+    if(r==='sales'){
+      if(method==='GET'&&parts[1]==='daily'){
+        const u=auth(db,token,'staff'),sum={};
+        db.sales.forEach(s=>{if(u.role==='Manager'||s.date===dayOff(0))sum[s.date]=(sum[s.date]||0)+s.total});
+        return Object.keys(sum).sort().map(date=>({date,total:sum[date]}))}
+      if(method==='POST'&&parts.length===1){
+        const u=auth(db,token,'staff'),lines=Array.isArray(b.lines)?b.lines:[];
+        if(!lines.length||lines.length>50)fail(400,'Add at least one item to the sale.');
+        const need={};
+        for(const l of lines){const id=+l.id,n=+l.n;
+          if(!Number.isInteger(id)||!Number.isInteger(n)||n<1||n>1000)fail(400,'Invalid sale line.');need[id]=(need[id]||0)+n}
+        // all-or-nothing: check everything first, change data only if every line is valid
+        let total=0;const rl=[];
+        for(const id of Object.keys(need)){
+          const med=db.meds.find(m=>m.id===+id);
+          if(!med)fail(404,'A medicine in this sale no longer exists.');
+          if(med.exp<=dayOff(0))fail(409,med.name+' is expired and cannot be sold.');
+          if(med.qty<need[id])fail(409,'Only '+med.qty+' units of '+med.name+' left.');
+          total+=med.price*need[id];rl.push({id:med.id,name:med.name,price:med.price,n:need[id]})}
+        rl.forEach(l=>{db.meds.find(m=>m.id===l.id).qty-=l.n});
+        const no=Math.max(1040,...db.sales.map(s=>s.no))+1,date=dayOff(0);
+        db.sales.push({no,date,total,by:u.email});rl.forEach(l=>db.lines.push({sale_no:no,med_id:l.id,name:l.name,price:l.price,qty:l.n}));
+        save(db);return{no,date,total,by:u.name,lines:rl}}}
+    if(r==='cart'){
+      const u=auth(db,token);
+      if(method==='GET')return{items:{...(db.carts[u.email]||{})}};
+      if(method==='PUT'){const c={};
+        for(const[k,v]of Object.entries(b.items||{})){const n=Math.floor(Number(v));
+          if(n>=1&&db.meds.some(m=>m.id===+k))c[k]=Math.min(n,99)}
+        db.carts[u.email]=c;save(db);return{items:{...c}}}}
+    fail(404,'Not found.')}
+  return{call}})();
+
+/* talking to the in-browser backend */
+async function api(path,opt={}){
+  try{return await Local.call(path,opt.method||'GET',opt.body||{},token)}
+  catch(x){
+    if(!x||!x.status)throw x;
+    if(x.status===401&&path!=='login'&&token){endSession();toast('Your session ended. Log in again.')}
+    const e=new Error(x.msg);e.status=x.status;throw e}}
+async function loadMeds(){
+  try{const d=await api('meds');const changed=JSON.stringify(d)!==JSON.stringify(meds);meds=d;setStatus('Data is saved in this browser. No server needed.');
+    if(changed){renderShop();if(user&&!dlg.open&&tab!=='New sale'&&!/INPUT|SELECT/.test(document.activeElement.tagName))renderStaff()}}
+  catch(e){setStatus('Could not load the data.')}}
+async function loadDaily(){try{daily=await api('sales/daily')}catch(e){daily=[]}}
+
+/* routing */
+function route(){const s=location.hash==='#staff';
+  $('#v-shop').classList.toggle('hide',s);$('#v-staff').classList.toggle('hide',!s);
+  $('#n-shop').classList.toggle('on',!s);$('#n-staff').classList.toggle('on',s)}
+addEventListener('hashchange',route);
+
+/* shop */
+function renderShop(){
+  $('#chips').innerHTML=['All',...CATS].map(c=>`<button class="chip ${c===cat?'on':''}" onclick="cat='${c}';renderShop()">${c}</button>`).join('');
+  const list=meds.filter(m=>(cat==='All'||m.cat===cat)&&m.name.toLowerCase().includes(shopQ)&&days(m.exp)>0);
+  $('#grid').innerHTML=list.length?list.map(m=>{const[s,c]=status(m);return`<div class="card"><div class="ic">${ICON[m.cat]||'💊'}</div><h3>${esc(m.name)}</h3><span class="muted">${esc(m.cat)}</span>
+  <div><span class="tag ${c}">${s}</span> ${m.rx?'<span class="tag t-rx">Prescription</span>':''}</div>
+  <div class="price">${fmt(m.price)}</div>
+  ${m.rx?'<button class="btn ghost sm" onclick="toast(\'Bring your prescription to the counter.\')">Ask a pharmacist</button>':`<button class="btn sm" ${m.qty?'':'disabled'} onclick="addCart(${m.id})">Add to pickup list</button>`}</div>`}).join(''):'<p class="muted">No products match your search. Try a shorter name.</p>';
+  const ids=Object.keys(cart).filter(i=>meds.some(x=>x.id==i));let t=0;
+  $('#cart').innerHTML=(ids.length?ids.map(i=>{const m=meds.find(x=>x.id==i);t+=m.price*cart[i];return`<div class="row"><span>${esc(m.name)} × ${cart[i]}</span><span>${fmt(m.price*cart[i])}</span></div>`}).join('')+`<div class="tot"><span>Total</span><span>${fmt(t)}</span></div><button class="btn" style="width:100%" onclick="reserve()">Reserve for pickup</button>`:'<p class="muted">Your list is empty. Add products to reserve them.</p>')+(user?`<p class="muted">Saved to ${esc(user.email)}.</p>`:'<p class="muted">Log in to save this list to your account.</p>');
+}
+function saveCart(){if(user)api('cart',{method:'PUT',body:{items:cart}}).catch(()=>toast('Could not save your pickup list.'))}
+function addCart(id){const m=meds.find(x=>x.id===id);if((cart[id]||0)>=m.qty)return toast('Only '+m.qty+' in stock.');cart[id]=(cart[id]||0)+1;saveCart();renderShop()}
+function reserve(){cart={};saveCart();renderShop();toast('Reserved. Collect at the counter today.')}
+$('#q').addEventListener('input',e=>{shopQ=e.target.value.toLowerCase().trim();renderShop()});
+
+/* login */
+async function signIn(ev){ev.preventDefault();
+  const err=$('#err'),fail=m=>{err.textContent=m;err.classList.remove('hide')};
+  try{const r=await api('login',{method:'POST',body:{email:$('#em').value.trim(),password:$('#pw').value}});
+    token=r.token;try{sessionStorage.setItem('ml_token',token)}catch(e){}
+    err.classList.add('hide');$('#pw').value='';await startSession(r.user,true)}
+  catch(e){fail(e.status===401||e.status===429?e.message:'Something went wrong. Reload the page and try again.')}}
+async function startSession(u,fresh){
+  user=u;$('#login').classList.add('hide');$('#portal').classList.remove('hide');$('#n-staff').textContent='My account';tab='Dashboard';
+  try{const c=await api('cart');const saved={...c.items};Object.keys(cart).forEach(k=>saved[k]=(saved[k]||0)+cart[k]);cart=saved;saveCart()}catch(e){}
+  await loadDaily();renderStaff();renderShop();if(fresh)toast('Logged in as '+u.email)}
+function endSession(){token=null;try{sessionStorage.removeItem('ml_token')}catch(e){}user=null;cart={};daily=[];
+  $('#portal').classList.add('hide');$('#login').classList.remove('hide');$('#n-staff').textContent='Log in';$('#em').value='';renderShop()}
+function signOut(){api('logout',{method:'POST'}).catch(()=>{});endSession()}
+
+/* staff */
+function renderStaff(){
+  const T=user.role==='Manager'?['Dashboard','Inventory','New sale','Reports']:['Dashboard','Inventory','New sale'];
+  $('#hello').textContent=`Hello, ${user.name} (${user.role})`;
+  $('#tabs').innerHTML=T.map(t=>`<button class="${t===tab?'on':''}" onclick="tab='${t}';renderStaff()">${t}</button>`).join('');
+  $('#tab').innerHTML=({Dashboard,Inventory,'New sale':Sale,Reports})[tab]();
+}
+const low=()=>meds.filter(m=>m.qty<=m.min),soon=()=>meds.filter(m=>days(m.exp)<=90).sort((a,b)=>days(a.exp)-days(b.exp));
+const todayTotal=()=>(daily.find(d=>d.date===iso(0))||{total:0}).total;
+function Dashboard(){
+  return`<div class="stats"><div class="stat"><b>${meds.length}</b>Products tracked</div><div class="stat"><b>${low().length}</b>Low or out of stock</div><div class="stat"><b>${soon().length}</b>Expiring within 90 days</div><div class="stat"><b>${fmt(todayTotal())}</b>Sales today</div></div>
+  <div class="two"><div class="panel"><h3>Stock alerts</h3>${low().map(m=>`<div class="row"><span>${esc(m.name)}</span><span><span class="tag ${status(m)[1]}">${m.qty} left (min ${m.min})</span> <button class="btn ghost sm" onclick="restock(${m.id})">+20</button></span></div>`).join('')||'<p class="muted">All products are above minimum stock.</p>'}</div>
+  <div class="panel"><h3>Expiration monitor</h3>${soon().map(m=>{const d=days(m.exp);return`<div class="row"><span>${esc(m.name)}</span><span class="tag ${d<=0?'t-bad':d<=30?'t-warn':'t-rx'}">${d<=0?'Expired':d+' days'}</span></div>`}).join('')||'<p class="muted">No medicines are close to expiry.</p>'}</div></div>`}
+async function restock(id){try{await api('meds/'+id+'/restock',{method:'POST',body:{amount:20}});await loadMeds();renderStaff();toast('Delivery recorded: +20 units.')}catch(e){toast(e.message)}}
+function Inventory(){
+  const rows=meds.filter(m=>m.name.toLowerCase().includes(invQ)).map(m=>{const[s,c]=status(m),d=days(m.exp);return`<tr><td><b>${esc(m.name)}</b><br><span class="muted">${esc(m.cat)}${m.rx?' · Rx':''}</span></td><td>${fmt(m.price)}</td><td>${m.qty}</td><td><span class="tag ${c}">${s}</span></td><td>${m.exp}${d<=90?` <span class="tag ${d<=0?'t-bad':'t-warn'}">${d<=0?'expired':d+'d'}</span>`:''}</td><td style="white-space:nowrap"><button class="btn ghost sm" onclick="openMed(${m.id})">Edit</button> ${user.role==='Manager'?`<button class="btn ghost sm" onclick="delMed(${m.id})">Delete</button>`:''}</td></tr>`}).join('');
+  return`<div class="tool"><input id="sq" type="search" placeholder="Search medicines" value="${esc(invQ)}" oninput="invQ=this.value.toLowerCase();renderStaff();const e=$('#sq');e.focus();e.setSelectionRange(99,99)" aria-label="Search inventory"><button class="btn" onclick="openMed()">Add medicine</button></div>
+  <div class="tw"><table><tr><th>Medicine</th><th>Price</th><th>Qty</th><th>Status</th><th>Expiry</th><th></th></tr>${rows||'<tr><td colspan="6" class="muted">No medicines found.</td></tr>'}</table></div>${user.role==='Pharmacist'?'<p class="muted">Deleting medicines is limited to managers.</p>':''}`}
+function openMed(id){editId=id||null;const m=meds.find(x=>x.id===id)||{name:'',cat:CATS[0],price:'',qty:'',min:10,exp:iso(365),rx:false};
+  $('#dt').textContent=id?'Edit medicine':'Add medicine';
+  $('#f-name').value=m.name;$('#f-cat').value=m.cat;$('#f-price').value=m.price;$('#f-qty').value=m.qty;$('#f-min').value=m.min;$('#f-exp').value=m.exp;$('#f-rx').checked=m.rx;dlg.showModal()}
+async function saveMed(){if(!$('#f').reportValidity())return;
+  const o={name:$('#f-name').value.trim(),cat:$('#f-cat').value,price:+$('#f-price').value,qty:+$('#f-qty').value,min:+$('#f-min').value,exp:$('#f-exp').value,rx:$('#f-rx').checked};
+  try{await api(editId?'meds/'+editId:'meds',{method:editId?'PUT':'POST',body:o});dlg.close();await loadMeds();renderStaff();toast('Medicine saved.')}catch(e){toast(e.message)}}
+async function delMed(id){const m=meds.find(x=>x.id===id);if(!confirm('Delete '+m.name+'?'))return;
+  try{await api('meds/'+id,{method:'DELETE'});await loadMeds();renderStaff();toast('Medicine deleted.')}catch(e){toast(e.message)}}
+function Sale(){
+  const tot=line.reduce((a,l)=>a+l.price*l.n,0);
+  return`<div class="two"><div class="panel"><h3>Register a purchase</h3>
+  <label for="sm" class="muted">Medicine</label><select id="sm">${meds.filter(m=>m.qty>0&&days(m.exp)>0).map(m=>`<option value="${m.id}">${esc(m.name)} (${m.qty} in stock) – ${fmt(m.price)}</option>`).join('')}</select>
+  <label for="sn" class="muted" style="margin-top:10px;display:block">Quantity</label><input id="sn" type="number" min="1" value="1">
+  <p><button class="btn" onclick="addLine()">Add to sale</button></p><p class="muted">Expired and out-of-stock items are hidden from this list.</p></div>
+  <div class="panel"><h3>Current sale</h3>${line.map((l,i)=>`<div class="row"><span>${esc(l.name)} × ${l.n}</span><span>${fmt(l.price*l.n)} <button class="btn ghost sm" onclick="line.splice(${i},1);renderStaff()" aria-label="Remove ${esc(l.name)}">✕</button></span></div>`).join('')||'<p class="muted">No items yet. Add a medicine to start.</p>'}
+  <div class="tot"><span>Total</span><span>${fmt(tot)}</span></div><button class="btn" ${line.length?'':'disabled'} onclick="finish()">Complete sale and print receipt</button>
+  ${receipt?`<div class="receipt"><b>MedLife Pharmacy – Receipt #${receipt.no}</b><br><span class="muted">${esc(receipt.date)} · Cashier: ${esc(receipt.by)}</span>${receipt.lines.map(l=>`<div class="row"><span>${esc(l.name)} × ${l.n}</span><span>${fmt(l.price*l.n)}</span></div>`).join('')}<div class="tot"><span>Total paid</span><span>${fmt(receipt.total)}</span></div></div>`:''}</div></div>`}
+function addLine(){const m=meds.find(x=>x.id==$('#sm').value);if(!m)return;const n=Math.max(1,+$('#sn').value||1);
+  const have=(line.find(l=>l.id===m.id)||{n:0}).n;if(have+n>m.qty)return toast('Only '+m.qty+' units available.');
+  const e=line.find(l=>l.id===m.id);e?e.n+=n:line.push({id:m.id,name:m.name,price:m.price,n});renderStaff()}
+async function finish(){
+  try{receipt=await api('sales',{method:'POST',body:{lines:line.map(l=>({id:l.id,n:l.n}))}});line=[];await Promise.all([loadMeds(),loadDaily()]);renderStaff();toast('Sale completed. Stock updated.')}
+  catch(e){toast(e.message);await loadMeds();renderStaff()}}
+function Reports(){
+  const series=[];for(let i=55;i>=0;i--){const d=iso(-i);series.push([d,(daily.find(x=>x.date===d)||{total:0}).total])}
+  let data;
+  if(period==='Daily')data=series.slice(-7).map(s=>[s[0].slice(5),s[1]]);
+  else if(period==='Weekly'){data=[];for(let w=0;w<8;w++){const sl=series.slice(w*7,w*7+7);data.push(['W'+(w+1),sl.reduce((a,s)=>a+s[1],0)])}}
+  else data=[['Last 30 days',series.slice(-30).reduce((a,s)=>a+s[1],0)]];
+  const mx=Math.max(1,...data.map(d=>d[1]));
+  return`<div class="chips" style="margin-top:16px">${['Daily','Weekly','Monthly'].map(p=>`<button class="chip ${p===period?'on':''}" onclick="period='${p}';renderStaff()">${p}</button>`).join('')}</div>
+  <div class="panel"><h3>${period} sales</h3><div class="bars" style="${period==='Monthly'?'justify-content:center':''}">${data.map(d=>`<div data-t="${fmt(d[1])}" style="height:${d[1]/mx*100}%;${period==='Monthly'?'max-width:140px':''}"></div>`).join('')}</div>
+  <div style="display:flex;gap:6px;margin-top:6px">${data.map(d=>`<span class="muted" style="flex:1;text-align:center;font-size:.75rem">${d[0]}</span>`).join('')}</div>
+  <p class="tot"><span>Period total</span><span>${fmt(data.reduce((a,d)=>a+d[1],0))}</span></p><p class="muted">Totals come from the data saved in this browser: sample history plus every sale completed here. Hover a bar to see its value.</p></div>`}
+
+(async function init(){
+  route();renderShop();await loadMeds();
+  if(token){try{const r=await api('me');await startSession(r.user,false)}catch(e){}}
+  setInterval(loadMeds,10000);
+})();
+</script>
+</body>
+</html>

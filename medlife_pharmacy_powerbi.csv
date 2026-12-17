@@ -1,0 +1,430 @@
+﻿sale_id,order_date,order_datetime,completed_datetime,processing_time_minutes,customer_id,customer_name,customer_city,customer_order_count,is_repeat_customer,employee_id,employee_name,sales_channel,order_status,sale_item_id,medicine_id,medicine_name,medicine_category,quantity,unit_price,line_revenue,current_stock,minimum_stock,is_out_of_stock,is_low_stock,expiry_date,prescription_required
+1,2026-08-05,2026-08-05T13:29:00,2026-08-05T13:34:00,5,71,Arman Akhmetova,Aktobe,3,1,2,Daniyar,Online,Completed,1,1,Paracetamol 500 mg,Pain relief,4,320.0,1280.0,139,30,0,0,2028-01-13,0
+1,2026-08-05,2026-08-05T13:29:00,2026-08-05T13:34:00,5,71,Arman Akhmetova,Aktobe,3,1,2,Daniyar,Online,Completed,2,11,Digital thermometer,Medical equipment,2,4200.0,8400.0,18,5,0,0,2029-05-27,0
+2,2026-02-17,2026-02-17T20:54:00,2026-02-17T20:59:00,5,18,Ayan Iskakova,Aktobe,9,1,2,Daniyar,Online,Completed,3,3,Citramon tablets,Pain relief,4,280.0,1120.0,60,20,0,0,2027-10-05,0
+2,2026-02-17,2026-02-17T20:54:00,2026-02-17T20:59:00,5,18,Ayan Iskakova,Aktobe,9,1,2,Daniyar,Online,Completed,4,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+2,2026-02-17,2026-02-17T20:54:00,2026-02-17T20:59:00,5,18,Ayan Iskakova,Aktobe,9,1,2,Daniyar,Online,Completed,5,1,Paracetamol 500 mg,Pain relief,2,320.0,640.0,139,30,0,0,2028-01-13,0
+3,2026-08-21,2026-08-21T14:44:00,2026-08-21T14:59:00,15,80,Islam Bekova,Astana,3,1,2,Daniyar,In-store,Completed,6,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+4,2026-01-30,2026-01-30T16:34:00,2026-01-30T16:37:00,3,14,Timur Iskakova,Aktobe,6,1,1,Aigerim,In-store,Completed,7,9,Activated charcoal,Digestive,3,250.0,750.0,90,25,0,0,2029-02-16,0
+4,2026-01-30,2026-01-30T16:34:00,2026-01-30T16:37:00,3,14,Timur Iskakova,Aktobe,6,1,1,Aigerim,In-store,Completed,8,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+4,2026-01-30,2026-01-30T16:34:00,2026-01-30T16:37:00,3,14,Timur Iskakova,Aktobe,6,1,1,Aigerim,In-store,Completed,9,1,Paracetamol 500 mg,Pain relief,1,320.0,320.0,139,30,0,0,2028-01-13,0
+5,2026-11-01,2026-11-01T11:55:00,2026-11-01T12:00:00,5,6,Aigerim Kassymov,Aktobe,9,1,4,Timur,In-store,Completed,10,10,Probiotic Linex,Digestive,1,3900.0,3900.0,20,10,0,0,2027-01-03,0
+5,2026-11-01,2026-11-01T11:55:00,2026-11-01T12:00:00,5,6,Aigerim Kassymov,Aktobe,9,1,4,Timur,In-store,Completed,11,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+6,2026-09-25,2026-09-25T14:16:00,2026-09-25T14:21:00,5,44,Alikhan Kassymov,Shymkent,3,1,1,Aigerim,In-store,Completed,12,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+6,2026-09-25,2026-09-25T14:16:00,2026-09-25T14:21:00,5,44,Alikhan Kassymov,Shymkent,3,1,1,Aigerim,In-store,Completed,13,8,Omega-3 capsules,Vitamins,2,5400.0,10800.0,28,10,0,0,2027-02-07,0
+7,2026-02-07,2026-02-07T09:39:00,2026-02-07T09:56:00,17,80,Islam Bekova,Astana,3,1,1,Aigerim,In-store,Completed,14,6,Ascorbic acid 1000 mg,Vitamins,2,2300.0,4600.0,70,20,0,0,2028-07-31,0
+8,2026-05-06,2026-05-06T14:10:00,2026-05-06T14:17:00,7,24,Madi Nurgaliyev,Almaty,7,1,2,Daniyar,Online,Completed,15,9,Activated charcoal,Digestive,2,250.0,500.0,90,25,0,0,2029-02-16,0
+8,2026-05-06,2026-05-06T14:10:00,2026-05-06T14:17:00,7,24,Madi Nurgaliyev,Almaty,7,1,2,Daniyar,Online,Completed,16,1,Paracetamol 500 mg,Pain relief,1,320.0,320.0,139,30,0,0,2028-01-13,0
+8,2026-05-06,2026-05-06T14:10:00,2026-05-06T14:17:00,7,24,Madi Nurgaliyev,Almaty,7,1,2,Daniyar,Online,Completed,17,11,Digital thermometer,Medical equipment,2,4200.0,8400.0,18,5,0,0,2029-05-27,0
+9,2026-03-10,2026-03-10T13:56:00,2026-03-10T14:00:00,4,24,Madi Nurgaliyev,Almaty,7,1,1,Aigerim,In-store,Completed,18,4,Strepsils lozenges,Cold & flu,1,1450.0,1450.0,45,15,0,0,2028-04-22,0
+9,2026-03-10,2026-03-10T13:56:00,2026-03-10T14:00:00,4,24,Madi Nurgaliyev,Almaty,7,1,1,Aigerim,In-store,Completed,19,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+10,2026-09-08,2026-09-08T13:58:00,2026-09-08T14:10:00,12,4,Miras Tulegenov,Almaty,4,1,2,Daniyar,In-store,Completed,20,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+11,2026-03-24,2026-03-24T17:35:00,2026-03-24T17:45:00,10,25,Ayan Omarov,Aktobe,7,1,1,Aigerim,Online,Completed,21,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+11,2026-03-24,2026-03-24T17:35:00,2026-03-24T17:45:00,10,25,Ayan Omarov,Aktobe,7,1,1,Aigerim,Online,Completed,22,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+12,2026-10-10,2026-10-10T12:08:00,2026-10-10T12:11:00,3,16,Islam Kim,Karaganda,6,1,4,Timur,Online,Completed,23,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+13,2026-05-08,2026-05-08T17:22:00,2026-05-08T17:33:00,11,65,Asel Sadykova,Aktobe,2,1,2,Daniyar,In-store,Completed,24,4,Strepsils lozenges,Cold & flu,2,1450.0,2900.0,45,15,0,0,2028-04-22,0
+14,2026-04-01,2026-04-01T19:01:00,2026-04-01T19:06:00,5,71,Arman Akhmetova,Aktobe,3,1,3,Madina,In-store,Completed,25,12,Blood pressure monitor,Medical equipment,1,21500.0,21500.0,4,5,0,1,2031-01-17,0
+14,2026-04-01,2026-04-01T19:01:00,2026-04-01T19:06:00,5,71,Arman Akhmetova,Aktobe,3,1,3,Madina,In-store,Completed,26,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+15,2026-07-15,2026-07-15T19:54:00,2026-07-15T20:01:00,7,9,Kamila Abdullina,Shymkent,11,1,4,Timur,In-store,Completed,27,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+15,2026-07-15,2026-07-15T19:54:00,2026-07-15T20:01:00,7,9,Kamila Abdullina,Shymkent,11,1,4,Timur,In-store,Completed,28,4,Strepsils lozenges,Cold & flu,1,1450.0,1450.0,45,15,0,0,2028-04-22,0
+15,2026-07-15,2026-07-15T19:54:00,2026-07-15T20:01:00,7,9,Kamila Abdullina,Shymkent,11,1,4,Timur,In-store,Completed,29,13,Amoxicillin 500 mg,Prescription,2,1850.0,3700.0,35,15,0,0,2027-11-24,1
+16,2026-05-23,2026-05-23T14:32:00,2026-05-23T14:39:00,7,78,Adiya Iskakova,Almaty,5,1,2,Daniyar,Online,Completed,30,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+17,2026-05-16,2026-05-16T10:38:00,2026-05-16T10:45:00,7,45,Asel Kim,Shymkent,4,1,2,Daniyar,In-store,Completed,31,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+17,2026-05-16,2026-05-16T10:38:00,2026-05-16T10:45:00,7,45,Asel Kim,Shymkent,4,1,2,Daniyar,In-store,Completed,32,10,Probiotic Linex,Digestive,1,3900.0,3900.0,20,10,0,0,2027-01-03,0
+18,2026-08-12,2026-08-12T09:59:00,2026-08-12T10:10:00,11,40,Nursultan Tulegenov,Aktobe,5,1,4,Timur,In-store,Completed,33,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+19,2026-12-07,2026-12-07T20:39:00,2026-12-07T20:45:00,6,61,Islam Akhmetova,Shymkent,3,1,3,Madina,In-store,Completed,34,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+20,2026-06-01,2026-06-01T16:12:00,2026-06-01T16:19:00,7,73,Arman Akhmetova,Karaganda,2,1,3,Madina,Online,Completed,35,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+20,2026-06-01,2026-06-01T16:12:00,2026-06-01T16:19:00,7,73,Arman Akhmetova,Karaganda,2,1,3,Madina,Online,Completed,36,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+21,2026-05-27,2026-05-27T13:50:00,2026-05-27T13:59:00,9,36,Daniyar Abdullina,Karaganda,2,1,2,Daniyar,In-store,Completed,37,8,Omega-3 capsules,Vitamins,2,5400.0,10800.0,28,10,0,0,2027-02-07,0
+22,2026-03-28,2026-03-28T17:18:00,2026-03-28T17:26:00,8,33,Kamila Omarov,Shymkent,2,1,2,Daniyar,Online,Completed,38,11,Digital thermometer,Medical equipment,2,4200.0,8400.0,18,5,0,0,2029-05-27,0
+22,2026-03-28,2026-03-28T17:18:00,2026-03-28T17:26:00,8,33,Kamila Omarov,Shymkent,2,1,2,Daniyar,Online,Completed,39,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+22,2026-03-28,2026-03-28T17:18:00,2026-03-28T17:26:00,8,33,Kamila Omarov,Shymkent,2,1,2,Daniyar,Online,Completed,40,4,Strepsils lozenges,Cold & flu,1,1450.0,1450.0,45,15,0,0,2028-04-22,0
+23,2026-09-01,2026-09-01T16:49:00,2026-09-01T16:53:00,4,18,Ayan Iskakova,Aktobe,9,1,3,Madina,In-store,Completed,41,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+23,2026-09-01,2026-09-01T16:49:00,2026-09-01T16:53:00,4,18,Ayan Iskakova,Aktobe,9,1,3,Madina,In-store,Completed,42,7,Vitamin D3 2000 IU,Vitamins,2,3200.0,6400.0,6,15,0,1,2028-11-08,0
+24,2026-01-03,2026-01-03T19:55:00,2026-01-03T20:06:00,11,5,Aruzhan Kim,Astana,8,1,2,Daniyar,In-store,Completed,43,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+24,2026-01-03,2026-01-03T19:55:00,2026-01-03T20:06:00,11,5,Aruzhan Kim,Astana,8,1,2,Daniyar,In-store,Completed,44,8,Omega-3 capsules,Vitamins,2,5400.0,10800.0,28,10,0,0,2027-02-07,0
+24,2026-01-03,2026-01-03T19:55:00,2026-01-03T20:06:00,11,5,Aruzhan Kim,Astana,8,1,2,Daniyar,In-store,Completed,45,1,Paracetamol 500 mg,Pain relief,1,320.0,320.0,139,30,0,0,2028-01-13,0
+24,2026-01-03,2026-01-03T19:55:00,2026-01-03T20:06:00,11,5,Aruzhan Kim,Astana,8,1,2,Daniyar,In-store,Completed,46,14,Omeprazole 20 mg,Prescription,2,1200.0,2400.0,22,15,0,0,2026-12-24,1
+25,2026-10-14,2026-10-14T16:48:00,2026-10-14T17:01:00,13,30,Adiya Nurgaliyev,Almaty,2,1,3,Madina,In-store,Completed,47,9,Activated charcoal,Digestive,2,250.0,500.0,90,25,0,0,2029-02-16,0
+25,2026-10-14,2026-10-14T16:48:00,2026-10-14T17:01:00,13,30,Adiya Nurgaliyev,Almaty,2,1,3,Madina,In-store,Completed,48,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+25,2026-10-14,2026-10-14T16:48:00,2026-10-14T17:01:00,13,30,Adiya Nurgaliyev,Almaty,2,1,3,Madina,In-store,Completed,49,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+26,2026-05-07,2026-05-07T19:17:00,2026-05-07T19:28:00,11,23,Nursultan Iskakova,Shymkent,4,1,3,Madina,In-store,Completed,50,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+27,2026-06-21,2026-06-21T14:34:00,2026-06-21T14:38:00,4,7,Aruzhan Kassymov,Astana,4,1,2,Daniyar,In-store,Completed,51,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+28,2026-10-05,2026-10-05T15:03:00,2026-10-05T15:08:00,5,19,Madi Kim,Almaty,7,1,4,Timur,In-store,Completed,52,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+28,2026-10-05,2026-10-05T15:03:00,2026-10-05T15:08:00,5,19,Madi Kim,Almaty,7,1,4,Timur,In-store,Completed,53,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+29,2026-07-19,2026-07-19T19:53:00,2026-07-19T20:00:00,7,48,Nursultan Kassymov,Almaty,3,1,2,Daniyar,In-store,Completed,54,4,Strepsils lozenges,Cold & flu,1,1450.0,1450.0,45,15,0,0,2028-04-22,0
+30,2026-09-06,2026-09-06T10:21:00,2026-09-06T10:31:00,10,54,Timur Nurgaliyev,Astana,3,1,3,Madina,Online,Completed,55,10,Probiotic Linex,Digestive,3,3900.0,11700.0,20,10,0,0,2027-01-03,0
+30,2026-09-06,2026-09-06T10:21:00,2026-09-06T10:31:00,10,54,Timur Nurgaliyev,Astana,3,1,3,Madina,Online,Completed,56,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+30,2026-09-06,2026-09-06T10:21:00,2026-09-06T10:31:00,10,54,Timur Nurgaliyev,Astana,3,1,3,Madina,Online,Completed,57,1,Paracetamol 500 mg,Pain relief,2,320.0,640.0,139,30,0,0,2028-01-13,0
+31,2026-02-12,2026-02-12T17:08:00,2026-02-12T17:20:00,12,8,Islam Tulegenov,Astana,4,1,1,Aigerim,In-store,Completed,58,6,Ascorbic acid 1000 mg,Vitamins,2,2300.0,4600.0,70,20,0,0,2028-07-31,0
+31,2026-02-12,2026-02-12T17:08:00,2026-02-12T17:20:00,12,8,Islam Tulegenov,Astana,4,1,1,Aigerim,In-store,Completed,59,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+32,2026-08-04,2026-08-04T13:05:00,2026-08-04T13:12:00,7,48,Nursultan Kassymov,Almaty,3,1,1,Aigerim,Online,Completed,60,2,Ibuprofen 200 mg,Pain relief,2,540.0,1080.0,12,30,0,1,2027-06-27,0
+33,2026-11-30,2026-11-30T10:01:00,2026-11-30T10:15:00,14,9,Kamila Abdullina,Shymkent,11,1,1,Aigerim,In-store,Completed,61,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+34,2026-04-22,2026-04-22T15:16:00,2026-04-22T15:27:00,11,8,Islam Tulegenov,Astana,4,1,3,Madina,In-store,Completed,62,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+35,2026-10-24,2026-10-24T10:19:00,2026-10-24T10:27:00,8,69,Dias Iskakova,Almaty,1,0,2,Daniyar,Online,Completed,63,10,Probiotic Linex,Digestive,2,3900.0,7800.0,20,10,0,0,2027-01-03,0
+36,2026-11-18,2026-11-18T13:44:00,2026-11-18T13:55:00,11,61,Islam Akhmetova,Shymkent,3,1,3,Madina,In-store,Completed,64,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+36,2026-11-18,2026-11-18T13:44:00,2026-11-18T13:55:00,11,61,Islam Akhmetova,Shymkent,3,1,3,Madina,In-store,Completed,65,1,Paracetamol 500 mg,Pain relief,1,320.0,320.0,139,30,0,0,2028-01-13,0
+36,2026-11-18,2026-11-18T13:44:00,2026-11-18T13:55:00,11,61,Islam Akhmetova,Shymkent,3,1,3,Madina,In-store,Completed,66,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+36,2026-11-18,2026-11-18T13:44:00,2026-11-18T13:55:00,11,61,Islam Akhmetova,Shymkent,3,1,3,Madina,In-store,Completed,67,9,Activated charcoal,Digestive,2,250.0,500.0,90,25,0,0,2029-02-16,0
+37,2026-09-08,2026-09-08T11:23:00,2026-09-08T11:32:00,9,58,Dana Bekova,Aktobe,2,1,3,Madina,In-store,Completed,68,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+37,2026-09-08,2026-09-08T11:23:00,2026-09-08T11:32:00,9,58,Dana Bekova,Aktobe,2,1,3,Madina,In-store,Completed,69,5,Nasal spray Otrivin,Cold & flu,3,1890.0,5670.0,8,10,0,1,2027-01-23,0
+38,2026-09-05,2026-09-05T15:52:00,2026-09-05T16:02:00,10,12,Madi Iskakova,Almaty,4,1,4,Timur,Online,Completed,70,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+39,2026-08-26,2026-08-26T16:42:00,2026-08-26T16:49:00,7,2,Aigerim Akhmetova,Astana,6,1,4,Timur,In-store,Completed,71,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+40,2026-11-02,2026-11-02T17:17:00,2026-11-02T17:25:00,8,23,Nursultan Iskakova,Shymkent,4,1,1,Aigerim,In-store,Completed,72,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+40,2026-11-02,2026-11-02T17:17:00,2026-11-02T17:25:00,8,23,Nursultan Iskakova,Shymkent,4,1,1,Aigerim,In-store,Completed,73,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+41,2026-08-18,2026-08-18T18:05:00,2026-08-18T18:11:00,6,18,Ayan Iskakova,Aktobe,9,1,1,Aigerim,In-store,Completed,74,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+41,2026-08-18,2026-08-18T18:05:00,2026-08-18T18:11:00,6,18,Ayan Iskakova,Aktobe,9,1,1,Aigerim,In-store,Completed,75,14,Omeprazole 20 mg,Prescription,4,1200.0,4800.0,22,15,0,0,2026-12-24,1
+42,2026-06-30,2026-06-30T17:17:00,2026-06-30T17:23:00,6,10,Aruzhan Omarov,Karaganda,4,1,3,Madina,In-store,Completed,76,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+42,2026-06-30,2026-06-30T17:17:00,2026-06-30T17:23:00,6,10,Aruzhan Omarov,Karaganda,4,1,3,Madina,In-store,Completed,77,12,Blood pressure monitor,Medical equipment,1,21500.0,21500.0,4,5,0,1,2031-01-17,0
+43,2026-10-29,2026-10-29T21:33:00,2026-10-29T21:42:00,9,78,Adiya Iskakova,Almaty,5,1,4,Timur,In-store,Completed,78,5,Nasal spray Otrivin,Cold & flu,2,1890.0,3780.0,8,10,0,1,2027-01-23,0
+43,2026-10-29,2026-10-29T21:33:00,2026-10-29T21:42:00,9,78,Adiya Iskakova,Almaty,5,1,4,Timur,In-store,Completed,79,1,Paracetamol 500 mg,Pain relief,1,320.0,320.0,139,30,0,0,2028-01-13,0
+44,2026-01-24,2026-01-24T21:35:00,2026-01-24T21:41:00,6,73,Arman Akhmetova,Karaganda,2,1,3,Madina,In-store,Completed,80,1,Paracetamol 500 mg,Pain relief,1,320.0,320.0,139,30,0,0,2028-01-13,0
+45,2026-08-29,2026-08-29T15:21:00,2026-08-29T15:26:00,5,3,Alikhan Kassymov,Almaty,4,1,4,Timur,In-store,Completed,81,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+45,2026-08-29,2026-08-29T15:21:00,2026-08-29T15:26:00,5,3,Alikhan Kassymov,Almaty,4,1,4,Timur,In-store,Completed,82,8,Omega-3 capsules,Vitamins,2,5400.0,10800.0,28,10,0,0,2027-02-07,0
+45,2026-08-29,2026-08-29T15:21:00,2026-08-29T15:26:00,5,3,Alikhan Kassymov,Almaty,4,1,4,Timur,In-store,Completed,83,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+46,2026-10-16,2026-10-16T20:05:00,2026-10-16T20:21:00,16,6,Aigerim Kassymov,Aktobe,9,1,3,Madina,In-store,Completed,84,4,Strepsils lozenges,Cold & flu,1,1450.0,1450.0,45,15,0,0,2028-04-22,0
+46,2026-10-16,2026-10-16T20:05:00,2026-10-16T20:21:00,16,6,Aigerim Kassymov,Aktobe,9,1,3,Madina,In-store,Completed,85,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+46,2026-10-16,2026-10-16T20:05:00,2026-10-16T20:21:00,16,6,Aigerim Kassymov,Aktobe,9,1,3,Madina,In-store,Completed,86,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+47,2026-08-08,2026-08-08T14:39:00,2026-08-08T14:42:00,3,75,Alikhan Tulegenov,Shymkent,4,1,1,Aigerim,In-store,Completed,87,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+47,2026-08-08,2026-08-08T14:39:00,2026-08-08T14:42:00,3,75,Alikhan Tulegenov,Shymkent,4,1,1,Aigerim,In-store,Completed,88,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+48,2026-10-10,2026-10-10T11:00:00,2026-10-10T11:07:00,7,40,Nursultan Tulegenov,Aktobe,5,1,2,Daniyar,In-store,Completed,89,5,Nasal spray Otrivin,Cold & flu,2,1890.0,3780.0,8,10,0,1,2027-01-23,0
+49,2026-08-21,2026-08-21T11:14:00,2026-08-21T11:28:00,14,53,Arman Sadykova,Almaty,1,0,3,Madina,In-store,Completed,90,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+49,2026-08-21,2026-08-21T11:14:00,2026-08-21T11:28:00,14,53,Arman Sadykova,Almaty,1,0,3,Madina,In-store,Completed,91,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+49,2026-08-21,2026-08-21T11:14:00,2026-08-21T11:28:00,14,53,Arman Sadykova,Almaty,1,0,3,Madina,In-store,Completed,92,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+50,2026-03-14,2026-03-14T11:10:00,2026-03-14T11:21:00,11,28,Aigerim Iskakova,Almaty,2,1,4,Timur,Online,Completed,93,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+50,2026-03-14,2026-03-14T11:10:00,2026-03-14T11:21:00,11,28,Aigerim Iskakova,Almaty,2,1,4,Timur,Online,Completed,94,12,Blood pressure monitor,Medical equipment,1,21500.0,21500.0,4,5,0,1,2031-01-17,0
+51,2026-05-20,2026-05-20T15:31:00,2026-05-20T15:38:00,7,28,Aigerim Iskakova,Almaty,2,1,4,Timur,In-store,Completed,95,1,Paracetamol 500 mg,Pain relief,1,320.0,320.0,139,30,0,0,2028-01-13,0
+51,2026-05-20,2026-05-20T15:31:00,2026-05-20T15:38:00,7,28,Aigerim Iskakova,Almaty,2,1,4,Timur,In-store,Completed,96,2,Ibuprofen 200 mg,Pain relief,2,540.0,1080.0,12,30,0,1,2027-06-27,0
+52,2026-10-22,2026-10-22T16:01:00,2026-10-22T16:18:00,17,38,Aliya Bekova,Almaty,2,1,1,Aigerim,In-store,Completed,97,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+52,2026-10-22,2026-10-22T16:01:00,2026-10-22T16:18:00,17,38,Aliya Bekova,Almaty,2,1,1,Aigerim,In-store,Completed,98,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+52,2026-10-22,2026-10-22T16:01:00,2026-10-22T16:18:00,17,38,Aliya Bekova,Almaty,2,1,1,Aigerim,In-store,Completed,99,11,Digital thermometer,Medical equipment,4,4200.0,16800.0,18,5,0,0,2029-05-27,0
+53,2026-08-12,2026-08-12T16:31:00,2026-08-12T16:46:00,15,21,Aigerim Kim,Karaganda,6,1,2,Daniyar,In-store,Completed,100,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+54,2026-09-11,2026-09-11T14:25:00,2026-09-11T14:37:00,12,24,Madi Nurgaliyev,Almaty,7,1,2,Daniyar,In-store,Completed,101,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+55,2026-01-01,2026-01-01T17:34:00,2026-01-01T17:41:00,7,3,Alikhan Kassymov,Almaty,4,1,2,Daniyar,In-store,Completed,102,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+55,2026-01-01,2026-01-01T17:34:00,2026-01-01T17:41:00,7,3,Alikhan Kassymov,Almaty,4,1,2,Daniyar,In-store,Completed,103,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+56,2026-05-28,2026-05-28T15:44:00,2026-05-28T15:52:00,8,2,Aigerim Akhmetova,Astana,6,1,3,Madina,Online,Completed,104,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+56,2026-05-28,2026-05-28T15:44:00,2026-05-28T15:52:00,8,2,Aigerim Akhmetova,Astana,6,1,3,Madina,Online,Completed,105,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+57,2026-04-26,2026-04-26T21:58:00,2026-04-26T22:02:00,4,74,Daniyar Akhmetova,Almaty,3,1,3,Madina,In-store,Completed,106,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+57,2026-04-26,2026-04-26T21:58:00,2026-04-26T22:02:00,4,74,Daniyar Akhmetova,Almaty,3,1,3,Madina,In-store,Completed,107,9,Activated charcoal,Digestive,2,250.0,500.0,90,25,0,0,2029-02-16,0
+57,2026-04-26,2026-04-26T21:58:00,2026-04-26T22:02:00,4,74,Daniyar Akhmetova,Almaty,3,1,3,Madina,In-store,Completed,108,12,Blood pressure monitor,Medical equipment,4,21500.0,86000.0,4,5,0,1,2031-01-17,0
+58,2026-05-05,2026-05-05T15:09:00,2026-05-05T15:16:00,7,70,Aliya Akhmetova,Shymkent,3,1,2,Daniyar,Online,Completed,109,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+58,2026-05-05,2026-05-05T15:09:00,2026-05-05T15:16:00,7,70,Aliya Akhmetova,Shymkent,3,1,2,Daniyar,Online,Completed,110,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+58,2026-05-05,2026-05-05T15:09:00,2026-05-05T15:16:00,7,70,Aliya Akhmetova,Shymkent,3,1,2,Daniyar,Online,Completed,111,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+59,2026-06-02,2026-06-02T19:37:00,2026-06-02T19:54:00,17,22,Sanzhar Bekova,Shymkent,7,1,1,Aigerim,In-store,Completed,112,9,Activated charcoal,Digestive,2,250.0,500.0,90,25,0,0,2029-02-16,0
+60,2026-07-13,2026-07-13T15:20:00,2026-07-13T15:32:00,12,78,Adiya Iskakova,Almaty,5,1,1,Aigerim,In-store,Completed,113,7,Vitamin D3 2000 IU,Vitamins,2,3200.0,6400.0,6,15,0,1,2028-11-08,0
+60,2026-07-13,2026-07-13T15:20:00,2026-07-13T15:32:00,12,78,Adiya Iskakova,Almaty,5,1,1,Aigerim,In-store,Completed,114,1,Paracetamol 500 mg,Pain relief,2,320.0,640.0,139,30,0,0,2028-01-13,0
+60,2026-07-13,2026-07-13T15:20:00,2026-07-13T15:32:00,12,78,Adiya Iskakova,Almaty,5,1,1,Aigerim,In-store,Completed,115,6,Ascorbic acid 1000 mg,Vitamins,2,2300.0,4600.0,70,20,0,0,2028-07-31,0
+61,2026-07-17,2026-07-17T21:50:00,2026-07-17T22:02:00,12,78,Adiya Iskakova,Almaty,5,1,2,Daniyar,In-store,Completed,116,10,Probiotic Linex,Digestive,2,3900.0,7800.0,20,10,0,0,2027-01-03,0
+61,2026-07-17,2026-07-17T21:50:00,2026-07-17T22:02:00,12,78,Adiya Iskakova,Almaty,5,1,2,Daniyar,In-store,Completed,117,6,Ascorbic acid 1000 mg,Vitamins,2,2300.0,4600.0,70,20,0,0,2028-07-31,0
+62,2026-08-14,2026-08-14T11:58:00,2026-08-14T12:05:00,7,44,Alikhan Kassymov,Shymkent,3,1,2,Daniyar,In-store,Completed,118,8,Omega-3 capsules,Vitamins,2,5400.0,10800.0,28,10,0,0,2027-02-07,0
+63,2026-05-16,2026-05-16T14:44:00,2026-05-16T14:51:00,7,4,Miras Tulegenov,Almaty,4,1,2,Daniyar,In-store,Completed,119,6,Ascorbic acid 1000 mg,Vitamins,2,2300.0,4600.0,70,20,0,0,2028-07-31,0
+63,2026-05-16,2026-05-16T14:44:00,2026-05-16T14:51:00,7,4,Miras Tulegenov,Almaty,4,1,2,Daniyar,In-store,Completed,120,11,Digital thermometer,Medical equipment,2,4200.0,8400.0,18,5,0,0,2029-05-27,0
+64,2026-10-05,2026-10-05T10:04:00,2026-10-05T10:09:00,5,39,Dias Kim,Astana,6,1,1,Aigerim,In-store,Completed,121,2,Ibuprofen 200 mg,Pain relief,2,540.0,1080.0,12,30,0,1,2027-06-27,0
+65,2026-02-21,2026-02-21T15:44:00,2026-02-21T15:50:00,6,2,Aigerim Akhmetova,Astana,6,1,2,Daniyar,In-store,Completed,122,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+65,2026-02-21,2026-02-21T15:44:00,2026-02-21T15:50:00,6,2,Aigerim Akhmetova,Astana,6,1,2,Daniyar,In-store,Completed,123,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+66,2026-04-03,2026-04-03T12:05:00,2026-04-03T12:14:00,9,17,Amina Kassymov,Shymkent,5,1,3,Madina,In-store,Completed,124,4,Strepsils lozenges,Cold & flu,1,1450.0,1450.0,45,15,0,0,2028-04-22,0
+66,2026-04-03,2026-04-03T12:05:00,2026-04-03T12:14:00,9,17,Amina Kassymov,Shymkent,5,1,3,Madina,In-store,Completed,125,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+67,2026-12-08,2026-12-08T09:51:00,2026-12-08T09:58:00,7,13,Amina Tulegenov,Almaty,9,1,2,Daniyar,In-store,Completed,126,10,Probiotic Linex,Digestive,3,3900.0,11700.0,20,10,0,0,2027-01-03,0
+67,2026-12-08,2026-12-08T09:51:00,2026-12-08T09:58:00,7,13,Amina Tulegenov,Almaty,9,1,2,Daniyar,In-store,Completed,127,5,Nasal spray Otrivin,Cold & flu,2,1890.0,3780.0,8,10,0,1,2027-01-23,0
+67,2026-12-08,2026-12-08T09:51:00,2026-12-08T09:58:00,7,13,Amina Tulegenov,Almaty,9,1,2,Daniyar,In-store,Completed,128,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+68,2026-06-04,2026-06-04T13:24:00,2026-06-04T13:36:00,12,5,Aruzhan Kim,Astana,8,1,2,Daniyar,In-store,Completed,129,12,Blood pressure monitor,Medical equipment,1,21500.0,21500.0,4,5,0,1,2031-01-17,0
+69,2026-12-04,2026-12-04T15:00:00,2026-12-04T15:08:00,8,40,Nursultan Tulegenov,Aktobe,5,1,3,Madina,In-store,Completed,130,8,Omega-3 capsules,Vitamins,2,5400.0,10800.0,28,10,0,0,2027-02-07,0
+69,2026-12-04,2026-12-04T15:00:00,2026-12-04T15:08:00,8,40,Nursultan Tulegenov,Aktobe,5,1,3,Madina,In-store,Completed,131,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+70,2026-06-30,2026-06-30T13:12:00,2026-06-30T13:21:00,9,39,Dias Kim,Astana,6,1,3,Madina,In-store,Completed,132,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+70,2026-06-30,2026-06-30T13:12:00,2026-06-30T13:21:00,9,39,Dias Kim,Astana,6,1,3,Madina,In-store,Completed,133,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+70,2026-06-30,2026-06-30T13:12:00,2026-06-30T13:21:00,9,39,Dias Kim,Astana,6,1,3,Madina,In-store,Completed,134,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+71,2026-03-09,2026-03-09T11:18:00,2026-03-09T11:24:00,6,19,Madi Kim,Almaty,7,1,1,Aigerim,Online,Completed,135,6,Ascorbic acid 1000 mg,Vitamins,3,2300.0,6900.0,70,20,0,0,2028-07-31,0
+71,2026-03-09,2026-03-09T11:18:00,2026-03-09T11:24:00,6,19,Madi Kim,Almaty,7,1,1,Aigerim,Online,Completed,136,9,Activated charcoal,Digestive,2,250.0,500.0,90,25,0,0,2029-02-16,0
+71,2026-03-09,2026-03-09T11:18:00,2026-03-09T11:24:00,6,19,Madi Kim,Almaty,7,1,1,Aigerim,Online,Completed,137,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+72,2026-09-04,2026-09-04T21:18:00,2026-09-04T21:29:00,11,15,Sanzhar Sadykova,Karaganda,3,1,1,Aigerim,Online,Completed,138,4,Strepsils lozenges,Cold & flu,2,1450.0,2900.0,45,15,0,0,2028-04-22,0
+73,2026-07-23,2026-07-23T21:51:00,2026-07-23T21:59:00,8,4,Miras Tulegenov,Almaty,4,1,2,Daniyar,In-store,Completed,139,6,Ascorbic acid 1000 mg,Vitamins,2,2300.0,4600.0,70,20,0,0,2028-07-31,0
+74,2026-05-15,2026-05-15T16:52:00,2026-05-15T17:01:00,9,17,Amina Kassymov,Shymkent,5,1,3,Madina,In-store,Completed,140,9,Activated charcoal,Digestive,3,250.0,750.0,90,25,0,0,2029-02-16,0
+74,2026-05-15,2026-05-15T16:52:00,2026-05-15T17:01:00,9,17,Amina Kassymov,Shymkent,5,1,3,Madina,In-store,Completed,141,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+75,2026-02-02,2026-02-02T16:29:00,2026-02-02T16:42:00,13,14,Timur Iskakova,Aktobe,6,1,2,Daniyar,In-store,Completed,142,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+75,2026-02-02,2026-02-02T16:29:00,2026-02-02T16:42:00,13,14,Timur Iskakova,Aktobe,6,1,2,Daniyar,In-store,Completed,143,8,Omega-3 capsules,Vitamins,2,5400.0,10800.0,28,10,0,0,2027-02-07,0
+75,2026-02-02,2026-02-02T16:29:00,2026-02-02T16:42:00,13,14,Timur Iskakova,Aktobe,6,1,2,Daniyar,In-store,Completed,144,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+76,2026-08-21,2026-08-21T14:47:00,2026-08-21T14:57:00,10,24,Madi Nurgaliyev,Almaty,7,1,2,Daniyar,In-store,Completed,145,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+76,2026-08-21,2026-08-21T14:47:00,2026-08-21T14:57:00,10,24,Madi Nurgaliyev,Almaty,7,1,2,Daniyar,In-store,Completed,146,2,Ibuprofen 200 mg,Pain relief,3,540.0,1620.0,12,30,0,1,2027-06-27,0
+76,2026-08-21,2026-08-21T14:47:00,2026-08-21T14:57:00,10,24,Madi Nurgaliyev,Almaty,7,1,2,Daniyar,In-store,Completed,147,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+77,2026-07-09,2026-07-09T13:28:00,2026-07-09T13:42:00,14,62,Adiya Iskakova,Karaganda,1,0,1,Aigerim,In-store,Completed,148,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+77,2026-07-09,2026-07-09T13:28:00,2026-07-09T13:42:00,14,62,Adiya Iskakova,Karaganda,1,0,1,Aigerim,In-store,Completed,149,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+78,2026-03-04,2026-03-04T20:52:00,2026-03-04T20:59:00,7,37,Timur Akhmetova,Astana,1,0,3,Madina,In-store,Completed,150,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+79,2026-10-17,2026-10-17T13:53:00,2026-10-17T14:04:00,11,9,Kamila Abdullina,Shymkent,11,1,1,Aigerim,Online,Completed,151,3,Citramon tablets,Pain relief,2,280.0,560.0,60,20,0,0,2027-10-05,0
+80,2026-11-02,2026-11-02T09:54:00,2026-11-02T10:10:00,16,79,Aigerim Akhmetova,Astana,2,1,2,Daniyar,Online,Completed,152,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+81,2026-05-02,2026-05-02T16:01:00,2026-05-02T16:06:00,5,3,Alikhan Kassymov,Almaty,4,1,3,Madina,In-store,Completed,153,8,Omega-3 capsules,Vitamins,2,5400.0,10800.0,28,10,0,0,2027-02-07,0
+81,2026-05-02,2026-05-02T16:01:00,2026-05-02T16:06:00,5,3,Alikhan Kassymov,Almaty,4,1,3,Madina,In-store,Completed,154,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+82,2026-09-15,2026-09-15T13:39:00,2026-09-15T13:42:00,3,52,Aruzhan Abdullina,Shymkent,1,0,4,Timur,In-store,Completed,155,1,Paracetamol 500 mg,Pain relief,4,320.0,1280.0,139,30,0,0,2028-01-13,0
+82,2026-09-15,2026-09-15T13:39:00,2026-09-15T13:42:00,3,52,Aruzhan Abdullina,Shymkent,1,0,4,Timur,In-store,Completed,156,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+83,2026-02-25,2026-02-25T15:58:00,2026-02-25T16:05:00,7,67,Aigerim Sadykova,Almaty,2,1,2,Daniyar,In-store,Completed,157,10,Probiotic Linex,Digestive,1,3900.0,3900.0,20,10,0,0,2027-01-03,0
+84,2026-10-08,2026-10-08T17:24:00,2026-10-08T17:40:00,16,23,Nursultan Iskakova,Shymkent,4,1,2,Daniyar,In-store,Completed,158,12,Blood pressure monitor,Medical equipment,1,21500.0,21500.0,4,5,0,1,2031-01-17,0
+85,2026-12-02,2026-12-02T17:49:00,2026-12-02T17:57:00,8,63,Aliya Bekova,Almaty,2,1,2,Daniyar,Online,Completed,159,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+85,2026-12-02,2026-12-02T17:49:00,2026-12-02T17:57:00,8,63,Aliya Bekova,Almaty,2,1,2,Daniyar,Online,Completed,160,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+86,2026-06-10,2026-06-10T17:23:00,2026-06-10T17:38:00,15,40,Nursultan Tulegenov,Aktobe,5,1,2,Daniyar,In-store,Completed,161,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+87,2026-07-10,2026-07-10T18:35:00,2026-07-10T18:38:00,3,75,Alikhan Tulegenov,Shymkent,4,1,2,Daniyar,In-store,Completed,162,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+87,2026-07-10,2026-07-10T18:35:00,2026-07-10T18:38:00,3,75,Alikhan Tulegenov,Shymkent,4,1,2,Daniyar,In-store,Completed,163,11,Digital thermometer,Medical equipment,3,4200.0,12600.0,18,5,0,0,2029-05-27,0
+88,2026-01-27,2026-01-27T21:38:00,2026-01-27T21:44:00,6,5,Aruzhan Kim,Astana,8,1,2,Daniyar,In-store,Completed,164,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+88,2026-01-27,2026-01-27T21:38:00,2026-01-27T21:44:00,6,5,Aruzhan Kim,Astana,8,1,2,Daniyar,In-store,Completed,165,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+89,2026-05-23,2026-05-23T16:51:00,2026-05-23T16:58:00,7,25,Ayan Omarov,Aktobe,7,1,3,Madina,In-store,Completed,166,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+89,2026-05-23,2026-05-23T16:51:00,2026-05-23T16:58:00,7,25,Ayan Omarov,Aktobe,7,1,3,Madina,In-store,Completed,167,1,Paracetamol 500 mg,Pain relief,2,320.0,640.0,139,30,0,0,2028-01-13,0
+90,2026-05-17,2026-05-17T10:17:00,2026-05-17T10:27:00,10,14,Timur Iskakova,Aktobe,6,1,2,Daniyar,In-store,Completed,168,10,Probiotic Linex,Digestive,1,3900.0,3900.0,20,10,0,0,2027-01-03,0
+90,2026-05-17,2026-05-17T10:17:00,2026-05-17T10:27:00,10,14,Timur Iskakova,Aktobe,6,1,2,Daniyar,In-store,Completed,169,11,Digital thermometer,Medical equipment,2,4200.0,8400.0,18,5,0,0,2029-05-27,0
+90,2026-05-17,2026-05-17T10:17:00,2026-05-17T10:27:00,10,14,Timur Iskakova,Aktobe,6,1,2,Daniyar,In-store,Completed,170,7,Vitamin D3 2000 IU,Vitamins,3,3200.0,9600.0,6,15,0,1,2028-11-08,0
+91,2026-02-16,2026-02-16T18:13:00,2026-02-16T18:20:00,7,20,Aigerim Nurgaliyev,Almaty,4,1,1,Aigerim,In-store,Completed,171,10,Probiotic Linex,Digestive,1,3900.0,3900.0,20,10,0,0,2027-01-03,0
+92,2026-01-27,2026-01-27T12:48:00,2026-01-27T12:57:00,9,38,Aliya Bekova,Almaty,2,1,1,Aigerim,In-store,Completed,172,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+92,2026-01-27,2026-01-27T12:48:00,2026-01-27T12:57:00,9,38,Aliya Bekova,Almaty,2,1,1,Aigerim,In-store,Completed,173,7,Vitamin D3 2000 IU,Vitamins,2,3200.0,6400.0,6,15,0,1,2028-11-08,0
+93,2026-02-28,2026-02-28T14:07:00,2026-02-28T14:13:00,6,39,Dias Kim,Astana,6,1,2,Daniyar,In-store,Completed,174,7,Vitamin D3 2000 IU,Vitamins,4,3200.0,12800.0,6,15,0,1,2028-11-08,0
+94,2026-01-29,2026-01-29T09:19:00,2026-01-29T09:33:00,14,50,Madi Omarov,Shymkent,4,1,3,Madina,In-store,Completed,175,8,Omega-3 capsules,Vitamins,2,5400.0,10800.0,28,10,0,0,2027-02-07,0
+95,2026-03-31,2026-03-31T12:34:00,2026-03-31T12:44:00,10,22,Sanzhar Bekova,Shymkent,7,1,4,Timur,Online,Completed,176,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+96,2026-08-24,2026-08-24T20:55:00,2026-08-24T21:01:00,6,19,Madi Kim,Almaty,7,1,2,Daniyar,In-store,Completed,177,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+97,2026-06-16,2026-06-16T12:39:00,2026-06-16T12:46:00,7,40,Nursultan Tulegenov,Aktobe,5,1,2,Daniyar,In-store,Completed,178,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+98,2026-09-26,2026-09-26T11:55:00,2026-09-26T12:01:00,6,15,Sanzhar Sadykova,Karaganda,3,1,2,Daniyar,In-store,Completed,179,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+98,2026-09-26,2026-09-26T11:55:00,2026-09-26T12:01:00,6,15,Sanzhar Sadykova,Karaganda,3,1,2,Daniyar,In-store,Completed,180,9,Activated charcoal,Digestive,3,250.0,750.0,90,25,0,0,2029-02-16,0
+99,2026-06-28,2026-06-28T14:52:00,2026-06-28T15:01:00,9,7,Aruzhan Kassymov,Astana,4,1,1,Aigerim,In-store,Completed,181,3,Citramon tablets,Pain relief,2,280.0,560.0,60,20,0,0,2027-10-05,0
+100,2026-12-02,2026-12-02T11:49:00,2026-12-02T11:58:00,9,21,Aigerim Kim,Karaganda,6,1,2,Daniyar,In-store,Completed,182,10,Probiotic Linex,Digestive,1,3900.0,3900.0,20,10,0,0,2027-01-03,0
+100,2026-12-02,2026-12-02T11:49:00,2026-12-02T11:58:00,9,21,Aigerim Kim,Karaganda,6,1,2,Daniyar,In-store,Completed,183,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+101,2026-11-18,2026-11-18T14:28:00,2026-11-18T14:32:00,4,20,Aigerim Nurgaliyev,Almaty,4,1,2,Daniyar,In-store,Completed,184,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+102,2026-08-25,2026-08-25T15:03:00,2026-08-25T15:09:00,6,13,Amina Tulegenov,Almaty,9,1,3,Madina,Online,Completed,185,10,Probiotic Linex,Digestive,1,3900.0,3900.0,20,10,0,0,2027-01-03,0
+103,2026-08-25,2026-08-25T16:50:00,2026-08-25T17:00:00,10,2,Aigerim Akhmetova,Astana,6,1,4,Timur,In-store,Completed,186,10,Probiotic Linex,Digestive,1,3900.0,3900.0,20,10,0,0,2027-01-03,0
+104,2026-03-19,2026-03-19T20:28:00,2026-03-19T20:32:00,4,67,Aigerim Sadykova,Almaty,2,1,2,Daniyar,In-store,Completed,187,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+104,2026-03-19,2026-03-19T20:28:00,2026-03-19T20:32:00,4,67,Aigerim Sadykova,Almaty,2,1,2,Daniyar,In-store,Completed,188,1,Paracetamol 500 mg,Pain relief,1,320.0,320.0,139,30,0,0,2028-01-13,0
+105,2026-08-13,2026-08-13T16:39:00,2026-08-13T16:44:00,5,17,Amina Kassymov,Shymkent,5,1,1,Aigerim,In-store,Completed,189,10,Probiotic Linex,Digestive,1,3900.0,3900.0,20,10,0,0,2027-01-03,0
+106,2026-11-20,2026-11-20T17:04:00,2026-11-20T17:10:00,6,25,Ayan Omarov,Aktobe,7,1,2,Daniyar,In-store,Completed,190,10,Probiotic Linex,Digestive,1,3900.0,3900.0,20,10,0,0,2027-01-03,0
+106,2026-11-20,2026-11-20T17:04:00,2026-11-20T17:10:00,6,25,Ayan Omarov,Aktobe,7,1,2,Daniyar,In-store,Completed,191,3,Citramon tablets,Pain relief,2,280.0,560.0,60,20,0,0,2027-10-05,0
+106,2026-11-20,2026-11-20T17:04:00,2026-11-20T17:10:00,6,25,Ayan Omarov,Aktobe,7,1,2,Daniyar,In-store,Completed,192,6,Ascorbic acid 1000 mg,Vitamins,3,2300.0,6900.0,70,20,0,0,2028-07-31,0
+107,2026-06-08,2026-06-08T21:44:00,2026-06-08T21:53:00,9,6,Aigerim Kassymov,Aktobe,9,1,3,Madina,In-store,Completed,193,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+107,2026-06-08,2026-06-08T21:44:00,2026-06-08T21:53:00,9,6,Aigerim Kassymov,Aktobe,9,1,3,Madina,In-store,Completed,194,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+108,2026-09-27,2026-09-27T11:42:00,2026-09-27T11:49:00,7,16,Islam Kim,Karaganda,6,1,2,Daniyar,In-store,Completed,195,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+109,2026-03-12,2026-03-12T12:18:00,2026-03-12T12:30:00,12,5,Aruzhan Kim,Astana,8,1,3,Madina,Online,Completed,196,1,Paracetamol 500 mg,Pain relief,2,320.0,640.0,139,30,0,0,2028-01-13,0
+109,2026-03-12,2026-03-12T12:18:00,2026-03-12T12:30:00,12,5,Aruzhan Kim,Astana,8,1,3,Madina,Online,Completed,197,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+109,2026-03-12,2026-03-12T12:18:00,2026-03-12T12:30:00,12,5,Aruzhan Kim,Astana,8,1,3,Madina,Online,Completed,198,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+110,2026-03-20,2026-03-20T12:53:00,2026-03-20T13:03:00,10,32,Madi Bekova,Karaganda,1,0,4,Timur,In-store,Completed,199,6,Ascorbic acid 1000 mg,Vitamins,2,2300.0,4600.0,70,20,0,0,2028-07-31,0
+111,2026-05-02,2026-05-02T21:39:00,2026-05-02T21:45:00,6,48,Nursultan Kassymov,Almaty,3,1,2,Daniyar,In-store,Completed,200,13,Amoxicillin 500 mg,Prescription,2,1850.0,3700.0,35,15,0,0,2027-11-24,1
+112,2026-04-10,2026-04-10T14:36:00,2026-04-10T14:52:00,16,21,Aigerim Kim,Karaganda,6,1,1,Aigerim,In-store,Completed,201,3,Citramon tablets,Pain relief,2,280.0,560.0,60,20,0,0,2027-10-05,0
+112,2026-04-10,2026-04-10T14:36:00,2026-04-10T14:52:00,16,21,Aigerim Kim,Karaganda,6,1,1,Aigerim,In-store,Completed,202,4,Strepsils lozenges,Cold & flu,1,1450.0,1450.0,45,15,0,0,2028-04-22,0
+113,2026-05-09,2026-05-09T10:30:00,2026-05-09T10:43:00,13,25,Ayan Omarov,Aktobe,7,1,1,Aigerim,Online,Completed,203,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+113,2026-05-09,2026-05-09T10:30:00,2026-05-09T10:43:00,13,25,Ayan Omarov,Aktobe,7,1,1,Aigerim,Online,Completed,204,2,Ibuprofen 200 mg,Pain relief,3,540.0,1620.0,12,30,0,1,2027-06-27,0
+113,2026-05-09,2026-05-09T10:30:00,2026-05-09T10:43:00,13,25,Ayan Omarov,Aktobe,7,1,1,Aigerim,Online,Completed,205,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+114,2026-08-12,2026-08-12T11:58:00,2026-08-12T12:03:00,5,20,Aigerim Nurgaliyev,Almaty,4,1,2,Daniyar,In-store,Completed,206,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+115,2026-07-17,2026-07-17T21:23:00,2026-07-17T21:28:00,5,14,Timur Iskakova,Aktobe,6,1,1,Aigerim,In-store,Completed,207,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+116,2026-05-27,2026-05-27T20:30:00,2026-05-27T20:40:00,10,7,Aruzhan Kassymov,Astana,4,1,3,Madina,In-store,Completed,208,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+117,2026-04-21,2026-04-21T18:35:00,2026-04-21T18:49:00,14,30,Adiya Nurgaliyev,Almaty,2,1,2,Daniyar,In-store,Completed,209,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+118,2026-08-03,2026-08-03T17:39:00,2026-08-03T17:46:00,7,5,Aruzhan Kim,Astana,8,1,4,Timur,In-store,Completed,210,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+119,2026-03-15,2026-03-15T14:00:00,2026-03-15T14:09:00,9,11,Asel Nurgaliyev,Astana,5,1,2,Daniyar,In-store,Completed,211,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+120,2026-09-27,2026-09-27T16:50:00,2026-09-27T17:06:00,16,25,Ayan Omarov,Aktobe,7,1,2,Daniyar,In-store,Completed,212,6,Ascorbic acid 1000 mg,Vitamins,2,2300.0,4600.0,70,20,0,0,2028-07-31,0
+120,2026-09-27,2026-09-27T16:50:00,2026-09-27T17:06:00,16,25,Ayan Omarov,Aktobe,7,1,2,Daniyar,In-store,Completed,213,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+121,2026-02-04,2026-02-04T14:46:00,2026-02-04T14:55:00,9,5,Aruzhan Kim,Astana,8,1,2,Daniyar,In-store,Completed,214,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+122,2026-11-26,2026-11-26T12:49:00,2026-11-26T12:59:00,10,78,Adiya Iskakova,Almaty,5,1,2,Daniyar,In-store,Completed,215,12,Blood pressure monitor,Medical equipment,2,21500.0,43000.0,4,5,0,1,2031-01-17,0
+123,2026-08-23,2026-08-23T10:12:00,2026-08-23T10:15:00,3,9,Kamila Abdullina,Shymkent,11,1,1,Aigerim,Online,Completed,216,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+123,2026-08-23,2026-08-23T10:12:00,2026-08-23T10:15:00,3,9,Kamila Abdullina,Shymkent,11,1,1,Aigerim,Online,Completed,217,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+124,2026-05-27,2026-05-27T14:49:00,2026-05-27T14:52:00,3,36,Daniyar Abdullina,Karaganda,2,1,1,Aigerim,Online,Completed,218,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+124,2026-05-27,2026-05-27T14:49:00,2026-05-27T14:52:00,3,36,Daniyar Abdullina,Karaganda,2,1,1,Aigerim,Online,Completed,219,12,Blood pressure monitor,Medical equipment,3,21500.0,64500.0,4,5,0,1,2031-01-17,0
+125,2026-06-23,2026-06-23T21:31:00,2026-06-23T21:41:00,10,16,Islam Kim,Karaganda,6,1,3,Madina,In-store,Completed,220,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+126,2026-11-05,2026-11-05T21:11:00,2026-11-05T21:19:00,8,14,Timur Iskakova,Aktobe,6,1,1,Aigerim,In-store,Completed,221,10,Probiotic Linex,Digestive,2,3900.0,7800.0,20,10,0,0,2027-01-03,0
+127,2026-03-27,2026-03-27T17:22:00,2026-03-27T17:29:00,7,45,Asel Kim,Shymkent,4,1,4,Timur,In-store,Completed,222,11,Digital thermometer,Medical equipment,3,4200.0,12600.0,18,5,0,0,2029-05-27,0
+127,2026-03-27,2026-03-27T17:22:00,2026-03-27T17:29:00,7,45,Asel Kim,Shymkent,4,1,4,Timur,In-store,Completed,223,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+128,2026-07-06,2026-07-06T16:47:00,2026-07-06T16:57:00,10,74,Daniyar Akhmetova,Almaty,3,1,1,Aigerim,In-store,Completed,224,1,Paracetamol 500 mg,Pain relief,1,320.0,320.0,139,30,0,0,2028-01-13,0
+128,2026-07-06,2026-07-06T16:47:00,2026-07-06T16:57:00,10,74,Daniyar Akhmetova,Almaty,3,1,1,Aigerim,In-store,Completed,225,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+128,2026-07-06,2026-07-06T16:47:00,2026-07-06T16:57:00,10,74,Daniyar Akhmetova,Almaty,3,1,1,Aigerim,In-store,Completed,226,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+129,2026-10-18,2026-10-18T10:09:00,2026-10-18T10:19:00,10,74,Daniyar Akhmetova,Almaty,3,1,2,Daniyar,In-store,Completed,227,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+129,2026-10-18,2026-10-18T10:09:00,2026-10-18T10:19:00,10,74,Daniyar Akhmetova,Almaty,3,1,2,Daniyar,In-store,Completed,228,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+130,2026-05-08,2026-05-08T20:01:00,2026-05-08T20:11:00,10,22,Sanzhar Bekova,Shymkent,7,1,2,Daniyar,In-store,Completed,229,5,Nasal spray Otrivin,Cold & flu,2,1890.0,3780.0,8,10,0,1,2027-01-23,0
+131,2026-04-20,2026-04-20T21:18:00,2026-04-20T21:28:00,10,80,Islam Bekova,Astana,3,1,1,Aigerim,In-store,Completed,230,3,Citramon tablets,Pain relief,2,280.0,560.0,60,20,0,0,2027-10-05,0
+132,2026-08-16,2026-08-16T21:51:00,2026-08-16T22:01:00,10,60,Ayan Tulegenov,Astana,3,1,2,Daniyar,In-store,Completed,231,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+133,2026-06-03,2026-06-03T19:45:00,2026-06-03T19:55:00,10,42,Ayan Bekova,Aktobe,3,1,1,Aigerim,In-store,Completed,232,4,Strepsils lozenges,Cold & flu,2,1450.0,2900.0,45,15,0,0,2028-04-22,0
+134,2026-05-02,2026-05-02T18:01:00,2026-05-02T18:07:00,6,25,Ayan Omarov,Aktobe,7,1,2,Daniyar,Online,Completed,233,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+135,2026-07-23,2026-07-23T21:46:00,2026-07-23T21:53:00,7,18,Ayan Iskakova,Aktobe,9,1,2,Daniyar,In-store,Completed,234,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+136,2026-08-19,2026-08-19T15:33:00,2026-08-19T15:39:00,6,65,Asel Sadykova,Aktobe,2,1,3,Madina,In-store,Completed,235,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+137,2026-01-29,2026-01-29T18:33:00,2026-01-29T18:38:00,5,8,Islam Tulegenov,Astana,4,1,2,Daniyar,In-store,Completed,236,9,Activated charcoal,Digestive,2,250.0,500.0,90,25,0,0,2029-02-16,0
+138,2026-02-10,2026-02-10T13:40:00,2026-02-10T13:55:00,15,12,Madi Iskakova,Almaty,4,1,3,Madina,In-store,Completed,237,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+139,2026-10-25,2026-10-25T12:42:00,2026-10-25T12:51:00,9,68,Dias Akhmetova,Almaty,1,0,2,Daniyar,Online,Completed,238,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+140,2026-11-25,2026-11-25T18:16:00,2026-11-25T18:25:00,9,50,Madi Omarov,Shymkent,4,1,2,Daniyar,In-store,Completed,239,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+140,2026-11-25,2026-11-25T18:16:00,2026-11-25T18:25:00,9,50,Madi Omarov,Shymkent,4,1,2,Daniyar,In-store,Completed,240,9,Activated charcoal,Digestive,3,250.0,750.0,90,25,0,0,2029-02-16,0
+141,2026-09-05,2026-09-05T13:51:00,2026-09-05T14:01:00,10,13,Amina Tulegenov,Almaty,9,1,1,Aigerim,In-store,Completed,241,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+141,2026-09-05,2026-09-05T13:51:00,2026-09-05T14:01:00,10,13,Amina Tulegenov,Almaty,9,1,1,Aigerim,In-store,Completed,242,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+142,2026-06-13,2026-06-13T17:55:00,2026-06-13T18:01:00,6,18,Ayan Iskakova,Aktobe,9,1,3,Madina,In-store,Completed,243,4,Strepsils lozenges,Cold & flu,1,1450.0,1450.0,45,15,0,0,2028-04-22,0
+143,2026-05-17,2026-05-17T15:09:00,2026-05-17T15:13:00,4,13,Amina Tulegenov,Almaty,9,1,2,Daniyar,In-store,Completed,244,14,Omeprazole 20 mg,Prescription,3,1200.0,3600.0,22,15,0,0,2026-12-24,1
+144,2026-10-23,2026-10-23T17:12:00,2026-10-23T17:23:00,11,22,Sanzhar Bekova,Shymkent,7,1,2,Daniyar,In-store,Completed,245,1,Paracetamol 500 mg,Pain relief,1,320.0,320.0,139,30,0,0,2028-01-13,0
+145,2026-07-21,2026-07-21T15:15:00,2026-07-21T15:20:00,5,16,Islam Kim,Karaganda,6,1,1,Aigerim,In-store,Completed,246,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+145,2026-07-21,2026-07-21T15:15:00,2026-07-21T15:20:00,5,16,Islam Kim,Karaganda,6,1,1,Aigerim,In-store,Completed,247,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+145,2026-07-21,2026-07-21T15:15:00,2026-07-21T15:20:00,5,16,Islam Kim,Karaganda,6,1,1,Aigerim,In-store,Completed,248,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+146,2026-05-16,2026-05-16T17:48:00,2026-05-16T17:55:00,7,2,Aigerim Akhmetova,Astana,6,1,1,Aigerim,In-store,Completed,249,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+146,2026-05-16,2026-05-16T17:48:00,2026-05-16T17:55:00,7,2,Aigerim Akhmetova,Astana,6,1,1,Aigerim,In-store,Completed,250,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+147,2026-10-09,2026-10-09T14:39:00,2026-10-09T14:49:00,10,6,Aigerim Kassymov,Aktobe,9,1,4,Timur,In-store,Completed,251,6,Ascorbic acid 1000 mg,Vitamins,2,2300.0,4600.0,70,20,0,0,2028-07-31,0
+147,2026-10-09,2026-10-09T14:39:00,2026-10-09T14:49:00,10,6,Aigerim Kassymov,Aktobe,9,1,4,Timur,In-store,Completed,252,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+147,2026-10-09,2026-10-09T14:39:00,2026-10-09T14:49:00,10,6,Aigerim Kassymov,Aktobe,9,1,4,Timur,In-store,Completed,253,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+148,2026-01-24,2026-01-24T10:45:00,2026-01-24T10:51:00,6,21,Aigerim Kim,Karaganda,6,1,2,Daniyar,In-store,Completed,254,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+148,2026-01-24,2026-01-24T10:45:00,2026-01-24T10:51:00,6,21,Aigerim Kim,Karaganda,6,1,2,Daniyar,In-store,Completed,255,10,Probiotic Linex,Digestive,1,3900.0,3900.0,20,10,0,0,2027-01-03,0
+149,2026-11-12,2026-11-12T17:19:00,2026-11-12T17:28:00,9,22,Sanzhar Bekova,Shymkent,7,1,2,Daniyar,In-store,Completed,256,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+149,2026-11-12,2026-11-12T17:19:00,2026-11-12T17:28:00,9,22,Sanzhar Bekova,Shymkent,7,1,2,Daniyar,In-store,Completed,257,1,Paracetamol 500 mg,Pain relief,2,320.0,640.0,139,30,0,0,2028-01-13,0
+150,2026-08-02,2026-08-02T16:50:00,2026-08-02T17:03:00,13,64,Aigerim Akhmetova,Almaty,2,1,3,Madina,In-store,Completed,258,11,Digital thermometer,Medical equipment,2,4200.0,8400.0,18,5,0,0,2029-05-27,0
+151,2026-10-24,2026-10-24T16:46:00,2026-10-24T16:49:00,3,21,Aigerim Kim,Karaganda,6,1,2,Daniyar,In-store,Completed,259,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+151,2026-10-24,2026-10-24T16:46:00,2026-10-24T16:49:00,3,21,Aigerim Kim,Karaganda,6,1,2,Daniyar,In-store,Completed,260,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+151,2026-10-24,2026-10-24T16:46:00,2026-10-24T16:49:00,3,21,Aigerim Kim,Karaganda,6,1,2,Daniyar,In-store,Completed,261,11,Digital thermometer,Medical equipment,2,4200.0,8400.0,18,5,0,0,2029-05-27,0
+152,2026-04-08,2026-04-08T10:20:00,2026-04-08T10:27:00,7,18,Ayan Iskakova,Aktobe,9,1,1,Aigerim,In-store,Completed,262,8,Omega-3 capsules,Vitamins,2,5400.0,10800.0,28,10,0,0,2027-02-07,0
+152,2026-04-08,2026-04-08T10:20:00,2026-04-08T10:27:00,7,18,Ayan Iskakova,Aktobe,9,1,1,Aigerim,In-store,Completed,263,12,Blood pressure monitor,Medical equipment,2,21500.0,43000.0,4,5,0,1,2031-01-17,0
+153,2026-09-23,2026-09-23T13:20:00,2026-09-23T13:37:00,17,21,Aigerim Kim,Karaganda,6,1,2,Daniyar,Online,Completed,264,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+153,2026-09-23,2026-09-23T13:20:00,2026-09-23T13:37:00,17,21,Aigerim Kim,Karaganda,6,1,2,Daniyar,Online,Completed,265,6,Ascorbic acid 1000 mg,Vitamins,2,2300.0,4600.0,70,20,0,0,2028-07-31,0
+154,2026-11-26,2026-11-26T18:16:00,2026-11-26T18:25:00,9,9,Kamila Abdullina,Shymkent,11,1,1,Aigerim,In-store,Completed,266,5,Nasal spray Otrivin,Cold & flu,2,1890.0,3780.0,8,10,0,1,2027-01-23,0
+155,2026-04-17,2026-04-17T17:31:00,2026-04-17T17:37:00,6,16,Islam Kim,Karaganda,6,1,4,Timur,Online,Completed,267,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+156,2026-10-06,2026-10-06T14:25:00,2026-10-06T14:37:00,12,75,Alikhan Tulegenov,Shymkent,4,1,4,Timur,In-store,Completed,268,12,Blood pressure monitor,Medical equipment,1,21500.0,21500.0,4,5,0,1,2031-01-17,0
+157,2026-08-15,2026-08-15T17:47:00,2026-08-15T17:54:00,7,9,Kamila Abdullina,Shymkent,11,1,2,Daniyar,Online,Completed,269,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+157,2026-08-15,2026-08-15T17:47:00,2026-08-15T17:54:00,7,9,Kamila Abdullina,Shymkent,11,1,2,Daniyar,Online,Completed,270,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+158,2026-05-05,2026-05-05T10:57:00,2026-05-05T11:05:00,8,33,Kamila Omarov,Shymkent,2,1,1,Aigerim,In-store,Completed,271,2,Ibuprofen 200 mg,Pain relief,2,540.0,1080.0,12,30,0,1,2027-06-27,0
+158,2026-05-05,2026-05-05T10:57:00,2026-05-05T11:05:00,8,33,Kamila Omarov,Shymkent,2,1,1,Aigerim,In-store,Completed,272,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+159,2026-10-09,2026-10-09T21:10:00,2026-10-09T21:17:00,7,72,Dana Abdullina,Aktobe,3,1,4,Timur,In-store,Completed,273,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+160,2026-11-27,2026-11-27T11:49:00,2026-11-27T11:53:00,4,25,Ayan Omarov,Aktobe,7,1,2,Daniyar,In-store,Completed,274,3,Citramon tablets,Pain relief,3,280.0,840.0,60,20,0,0,2027-10-05,0
+160,2026-11-27,2026-11-27T11:49:00,2026-11-27T11:53:00,4,25,Ayan Omarov,Aktobe,7,1,2,Daniyar,In-store,Completed,275,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+160,2026-11-27,2026-11-27T11:49:00,2026-11-27T11:53:00,4,25,Ayan Omarov,Aktobe,7,1,2,Daniyar,In-store,Completed,276,14,Omeprazole 20 mg,Prescription,2,1200.0,2400.0,22,15,0,0,2026-12-24,1
+161,2026-04-06,2026-04-06T20:55:00,2026-04-06T21:09:00,14,64,Aigerim Akhmetova,Almaty,2,1,1,Aigerim,In-store,Completed,277,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+162,2026-11-25,2026-11-25T16:31:00,2026-11-25T16:44:00,13,6,Aigerim Kassymov,Aktobe,9,1,2,Daniyar,In-store,Completed,278,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+162,2026-11-25,2026-11-25T16:31:00,2026-11-25T16:44:00,13,6,Aigerim Kassymov,Aktobe,9,1,2,Daniyar,In-store,Completed,279,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+162,2026-11-25,2026-11-25T16:31:00,2026-11-25T16:44:00,13,6,Aigerim Kassymov,Aktobe,9,1,2,Daniyar,In-store,Completed,280,12,Blood pressure monitor,Medical equipment,1,21500.0,21500.0,4,5,0,1,2031-01-17,0
+163,2026-06-22,2026-06-22T18:36:00,2026-06-22T18:46:00,10,9,Kamila Abdullina,Shymkent,11,1,3,Madina,In-store,Completed,281,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+163,2026-06-22,2026-06-22T18:36:00,2026-06-22T18:46:00,10,9,Kamila Abdullina,Shymkent,11,1,3,Madina,In-store,Completed,282,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+164,2026-02-18,2026-02-18T13:08:00,2026-02-18T13:15:00,7,72,Dana Abdullina,Aktobe,3,1,1,Aigerim,In-store,Completed,283,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+164,2026-02-18,2026-02-18T13:08:00,2026-02-18T13:15:00,7,72,Dana Abdullina,Aktobe,3,1,1,Aigerim,In-store,Completed,284,6,Ascorbic acid 1000 mg,Vitamins,2,2300.0,4600.0,70,20,0,0,2028-07-31,0
+165,2026-01-06,2026-01-06T13:23:00,2026-01-06T13:33:00,10,3,Alikhan Kassymov,Almaty,4,1,1,Aigerim,In-store,Completed,285,9,Activated charcoal,Digestive,2,250.0,500.0,90,25,0,0,2029-02-16,0
+165,2026-01-06,2026-01-06T13:23:00,2026-01-06T13:33:00,10,3,Alikhan Kassymov,Almaty,4,1,1,Aigerim,In-store,Completed,286,12,Blood pressure monitor,Medical equipment,2,21500.0,43000.0,4,5,0,1,2031-01-17,0
+166,2026-11-24,2026-11-24T20:18:00,2026-11-24T20:24:00,6,10,Aruzhan Omarov,Karaganda,4,1,4,Timur,In-store,Completed,287,10,Probiotic Linex,Digestive,1,3900.0,3900.0,20,10,0,0,2027-01-03,0
+166,2026-11-24,2026-11-24T20:18:00,2026-11-24T20:24:00,6,10,Aruzhan Omarov,Karaganda,4,1,4,Timur,In-store,Completed,288,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+167,2026-08-30,2026-08-30T18:51:00,2026-08-30T19:00:00,9,10,Aruzhan Omarov,Karaganda,4,1,1,Aigerim,In-store,Completed,289,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+167,2026-08-30,2026-08-30T18:51:00,2026-08-30T19:00:00,9,10,Aruzhan Omarov,Karaganda,4,1,1,Aigerim,In-store,Completed,290,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+167,2026-08-30,2026-08-30T18:51:00,2026-08-30T19:00:00,9,10,Aruzhan Omarov,Karaganda,4,1,1,Aigerim,In-store,Completed,291,8,Omega-3 capsules,Vitamins,3,5400.0,16200.0,28,10,0,0,2027-02-07,0
+168,2026-02-27,2026-02-27T11:35:00,2026-02-27T11:48:00,13,9,Kamila Abdullina,Shymkent,11,1,2,Daniyar,In-store,Completed,292,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+168,2026-02-27,2026-02-27T11:35:00,2026-02-27T11:48:00,13,9,Kamila Abdullina,Shymkent,11,1,2,Daniyar,In-store,Completed,293,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+168,2026-02-27,2026-02-27T11:35:00,2026-02-27T11:48:00,13,9,Kamila Abdullina,Shymkent,11,1,2,Daniyar,In-store,Completed,294,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+169,2026-09-19,2026-09-19T15:03:00,2026-09-19T15:10:00,7,23,Nursultan Iskakova,Shymkent,4,1,2,Daniyar,In-store,Completed,295,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+169,2026-09-19,2026-09-19T15:03:00,2026-09-19T15:10:00,7,23,Nursultan Iskakova,Shymkent,4,1,2,Daniyar,In-store,Completed,296,5,Nasal spray Otrivin,Cold & flu,2,1890.0,3780.0,8,10,0,1,2027-01-23,0
+170,2026-04-22,2026-04-22T16:02:00,2026-04-22T16:09:00,7,42,Ayan Bekova,Aktobe,3,1,2,Daniyar,In-store,Completed,297,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+170,2026-04-22,2026-04-22T16:02:00,2026-04-22T16:09:00,7,42,Ayan Bekova,Aktobe,3,1,2,Daniyar,In-store,Completed,298,1,Paracetamol 500 mg,Pain relief,2,320.0,640.0,139,30,0,0,2028-01-13,0
+170,2026-04-22,2026-04-22T16:02:00,2026-04-22T16:09:00,7,42,Ayan Bekova,Aktobe,3,1,2,Daniyar,In-store,Completed,299,5,Nasal spray Otrivin,Cold & flu,2,1890.0,3780.0,8,10,0,1,2027-01-23,0
+171,2026-11-27,2026-11-27T21:23:00,2026-11-27T21:39:00,16,17,Amina Kassymov,Shymkent,5,1,4,Timur,Online,Completed,300,11,Digital thermometer,Medical equipment,2,4200.0,8400.0,18,5,0,0,2029-05-27,0
+171,2026-11-27,2026-11-27T21:23:00,2026-11-27T21:39:00,16,17,Amina Kassymov,Shymkent,5,1,4,Timur,Online,Completed,301,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+172,2026-03-02,2026-03-02T12:34:00,2026-03-02T12:41:00,7,6,Aigerim Kassymov,Aktobe,9,1,4,Timur,Online,Completed,302,5,Nasal spray Otrivin,Cold & flu,2,1890.0,3780.0,8,10,0,1,2027-01-23,0
+172,2026-03-02,2026-03-02T12:34:00,2026-03-02T12:41:00,7,6,Aigerim Kassymov,Aktobe,9,1,4,Timur,Online,Completed,303,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+172,2026-03-02,2026-03-02T12:34:00,2026-03-02T12:41:00,7,6,Aigerim Kassymov,Aktobe,9,1,4,Timur,Online,Completed,304,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+173,2026-04-28,2026-04-28T13:22:00,2026-04-28T13:27:00,5,9,Kamila Abdullina,Shymkent,11,1,4,Timur,In-store,Completed,305,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+174,2026-01-09,2026-01-09T13:04:00,2026-01-09T13:08:00,4,2,Aigerim Akhmetova,Astana,6,1,2,Daniyar,In-store,Completed,306,12,Blood pressure monitor,Medical equipment,1,21500.0,21500.0,4,5,0,1,2031-01-17,0
+175,2026-08-13,2026-08-13T13:13:00,2026-08-13T13:24:00,11,51,Nursultan Kassymov,Aktobe,2,1,1,Aigerim,Online,Completed,307,12,Blood pressure monitor,Medical equipment,1,21500.0,21500.0,4,5,0,1,2031-01-17,0
+176,2026-10-23,2026-10-23T16:43:00,2026-10-23T16:55:00,12,11,Asel Nurgaliyev,Astana,5,1,4,Timur,Online,Completed,308,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+176,2026-10-23,2026-10-23T16:43:00,2026-10-23T16:55:00,12,11,Asel Nurgaliyev,Astana,5,1,4,Timur,Online,Completed,309,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+177,2026-10-30,2026-10-30T19:58:00,2026-10-30T20:03:00,5,39,Dias Kim,Astana,6,1,2,Daniyar,In-store,Completed,310,11,Digital thermometer,Medical equipment,2,4200.0,8400.0,18,5,0,0,2029-05-27,0
+178,2026-09-26,2026-09-26T14:26:00,2026-09-26T14:33:00,7,13,Amina Tulegenov,Almaty,9,1,1,Aigerim,In-store,Completed,311,4,Strepsils lozenges,Cold & flu,1,1450.0,1450.0,45,15,0,0,2028-04-22,0
+179,2026-03-15,2026-03-15T18:58:00,2026-03-15T19:01:00,3,18,Ayan Iskakova,Aktobe,9,1,2,Daniyar,In-store,Completed,312,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+179,2026-03-15,2026-03-15T18:58:00,2026-03-15T19:01:00,3,18,Ayan Iskakova,Aktobe,9,1,2,Daniyar,In-store,Completed,313,4,Strepsils lozenges,Cold & flu,1,1450.0,1450.0,45,15,0,0,2028-04-22,0
+180,2026-08-19,2026-08-19T19:05:00,2026-08-19T19:13:00,8,58,Dana Bekova,Aktobe,2,1,1,Aigerim,In-store,Completed,314,1,Paracetamol 500 mg,Pain relief,1,320.0,320.0,139,30,0,0,2028-01-13,0
+180,2026-08-19,2026-08-19T19:05:00,2026-08-19T19:13:00,8,58,Dana Bekova,Aktobe,2,1,1,Aigerim,In-store,Completed,315,2,Ibuprofen 200 mg,Pain relief,2,540.0,1080.0,12,30,0,1,2027-06-27,0
+181,2026-10-14,2026-10-14T13:13:00,2026-10-14T13:25:00,12,15,Sanzhar Sadykova,Karaganda,3,1,4,Timur,In-store,Completed,316,12,Blood pressure monitor,Medical equipment,4,21500.0,86000.0,4,5,0,1,2031-01-17,0
+181,2026-10-14,2026-10-14T13:13:00,2026-10-14T13:25:00,12,15,Sanzhar Sadykova,Karaganda,3,1,4,Timur,In-store,Completed,317,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+181,2026-10-14,2026-10-14T13:13:00,2026-10-14T13:25:00,12,15,Sanzhar Sadykova,Karaganda,3,1,4,Timur,In-store,Completed,318,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+182,2026-04-15,2026-04-15T15:15:00,2026-04-15T15:23:00,8,51,Nursultan Kassymov,Aktobe,2,1,2,Daniyar,In-store,Completed,319,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+182,2026-04-15,2026-04-15T15:15:00,2026-04-15T15:23:00,8,51,Nursultan Kassymov,Aktobe,2,1,2,Daniyar,In-store,Completed,320,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+183,2026-02-20,2026-02-20T18:46:00,2026-02-20T18:53:00,7,60,Ayan Tulegenov,Astana,3,1,4,Timur,In-store,Completed,321,10,Probiotic Linex,Digestive,2,3900.0,7800.0,20,10,0,0,2027-01-03,0
+183,2026-02-20,2026-02-20T18:46:00,2026-02-20T18:53:00,7,60,Ayan Tulegenov,Astana,3,1,4,Timur,In-store,Completed,322,4,Strepsils lozenges,Cold & flu,1,1450.0,1450.0,45,15,0,0,2028-04-22,0
+184,2026-10-11,2026-10-11T20:37:00,2026-10-11T20:47:00,10,13,Amina Tulegenov,Almaty,9,1,1,Aigerim,In-store,Completed,323,4,Strepsils lozenges,Cold & flu,1,1450.0,1450.0,45,15,0,0,2028-04-22,0
+184,2026-10-11,2026-10-11T20:37:00,2026-10-11T20:47:00,10,13,Amina Tulegenov,Almaty,9,1,1,Aigerim,In-store,Completed,324,8,Omega-3 capsules,Vitamins,3,5400.0,16200.0,28,10,0,0,2027-02-07,0
+185,2026-06-22,2026-06-22T13:52:00,2026-06-22T14:00:00,8,45,Asel Kim,Shymkent,4,1,3,Madina,In-store,Completed,325,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+185,2026-06-22,2026-06-22T13:52:00,2026-06-22T14:00:00,8,45,Asel Kim,Shymkent,4,1,3,Madina,In-store,Completed,326,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+186,2026-04-05,2026-04-05T20:34:00,2026-04-05T20:50:00,16,75,Alikhan Tulegenov,Shymkent,4,1,2,Daniyar,Online,Completed,327,14,Omeprazole 20 mg,Prescription,2,1200.0,2400.0,22,15,0,0,2026-12-24,1
+187,2026-07-31,2026-07-31T12:40:00,2026-07-31T12:45:00,5,42,Ayan Bekova,Aktobe,3,1,1,Aigerim,In-store,Completed,328,10,Probiotic Linex,Digestive,2,3900.0,7800.0,20,10,0,0,2027-01-03,0
+187,2026-07-31,2026-07-31T12:40:00,2026-07-31T12:45:00,5,42,Ayan Bekova,Aktobe,3,1,1,Aigerim,In-store,Completed,329,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+188,2026-09-05,2026-09-05T17:01:00,2026-09-05T17:03:00,2,24,Madi Nurgaliyev,Almaty,7,1,1,Aigerim,In-store,Completed,330,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+189,2026-08-09,2026-08-09T18:58:00,2026-08-09T19:03:00,5,70,Aliya Akhmetova,Shymkent,3,1,2,Daniyar,In-store,Completed,331,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+189,2026-08-09,2026-08-09T18:58:00,2026-08-09T19:03:00,5,70,Aliya Akhmetova,Shymkent,3,1,2,Daniyar,In-store,Completed,332,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+190,2026-07-11,2026-07-11T20:29:00,2026-07-11T20:37:00,8,79,Aigerim Akhmetova,Astana,2,1,1,Aigerim,In-store,Completed,333,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+190,2026-07-11,2026-07-11T20:29:00,2026-07-11T20:37:00,8,79,Aigerim Akhmetova,Astana,2,1,1,Aigerim,In-store,Completed,334,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+190,2026-07-11,2026-07-11T20:29:00,2026-07-11T20:37:00,8,79,Aigerim Akhmetova,Astana,2,1,1,Aigerim,In-store,Completed,335,1,Paracetamol 500 mg,Pain relief,1,320.0,320.0,139,30,0,0,2028-01-13,0
+191,2026-01-05,2026-01-05T17:05:00,2026-01-05T17:13:00,8,19,Madi Kim,Almaty,7,1,3,Madina,In-store,Completed,336,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+191,2026-01-05,2026-01-05T17:05:00,2026-01-05T17:13:00,8,19,Madi Kim,Almaty,7,1,3,Madina,In-store,Completed,337,9,Activated charcoal,Digestive,3,250.0,750.0,90,25,0,0,2029-02-16,0
+191,2026-01-05,2026-01-05T17:05:00,2026-01-05T17:13:00,8,19,Madi Kim,Almaty,7,1,3,Madina,In-store,Completed,338,1,Paracetamol 500 mg,Pain relief,2,320.0,640.0,139,30,0,0,2028-01-13,0
+192,2026-10-18,2026-10-18T15:02:00,2026-10-18T15:16:00,14,39,Dias Kim,Astana,6,1,1,Aigerim,In-store,Completed,339,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+192,2026-10-18,2026-10-18T15:02:00,2026-10-18T15:16:00,14,39,Dias Kim,Astana,6,1,1,Aigerim,In-store,Completed,340,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+193,2026-03-15,2026-03-15T18:45:00,2026-03-15T18:57:00,12,71,Arman Akhmetova,Aktobe,3,1,1,Aigerim,In-store,Completed,341,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+193,2026-03-15,2026-03-15T18:45:00,2026-03-15T18:57:00,12,71,Arman Akhmetova,Aktobe,3,1,1,Aigerim,In-store,Completed,342,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+194,2026-03-13,2026-03-13T18:44:00,2026-03-13T18:54:00,10,22,Sanzhar Bekova,Shymkent,7,1,4,Timur,In-store,Completed,343,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+194,2026-03-13,2026-03-13T18:44:00,2026-03-13T18:54:00,10,22,Sanzhar Bekova,Shymkent,7,1,4,Timur,In-store,Completed,344,2,Ibuprofen 200 mg,Pain relief,3,540.0,1620.0,12,30,0,1,2027-06-27,0
+195,2026-07-23,2026-07-23T21:20:00,2026-07-23T21:23:00,3,12,Madi Iskakova,Almaty,4,1,4,Timur,In-store,Completed,345,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+195,2026-07-23,2026-07-23T21:20:00,2026-07-23T21:23:00,3,12,Madi Iskakova,Almaty,4,1,4,Timur,In-store,Completed,346,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+196,2026-11-13,2026-11-13T14:15:00,2026-11-13T14:25:00,10,4,Miras Tulegenov,Almaty,4,1,1,Aigerim,In-store,Completed,347,12,Blood pressure monitor,Medical equipment,1,21500.0,21500.0,4,5,0,1,2031-01-17,0
+196,2026-11-13,2026-11-13T14:15:00,2026-11-13T14:25:00,10,4,Miras Tulegenov,Almaty,4,1,1,Aigerim,In-store,Completed,348,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+197,2026-01-03,2026-01-03T20:28:00,2026-01-03T20:34:00,6,12,Madi Iskakova,Almaty,4,1,1,Aigerim,In-store,Completed,349,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+197,2026-01-03,2026-01-03T20:28:00,2026-01-03T20:34:00,6,12,Madi Iskakova,Almaty,4,1,1,Aigerim,In-store,Completed,350,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+198,2026-02-17,2026-02-17T16:50:00,2026-02-17T16:56:00,6,17,Amina Kassymov,Shymkent,5,1,1,Aigerim,In-store,Completed,351,9,Activated charcoal,Digestive,3,250.0,750.0,90,25,0,0,2029-02-16,0
+199,2026-05-05,2026-05-05T16:10:00,2026-05-05T16:20:00,10,8,Islam Tulegenov,Astana,4,1,1,Aigerim,In-store,Completed,352,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+200,2026-08-04,2026-08-04T14:50:00,2026-08-04T14:54:00,4,11,Asel Nurgaliyev,Astana,5,1,1,Aigerim,In-store,Completed,353,4,Strepsils lozenges,Cold & flu,1,1450.0,1450.0,45,15,0,0,2028-04-22,0
+200,2026-08-04,2026-08-04T14:50:00,2026-08-04T14:54:00,4,11,Asel Nurgaliyev,Astana,5,1,1,Aigerim,In-store,Completed,354,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+201,2026-07-22,2026-07-22T14:39:00,2026-07-22T14:46:00,7,63,Aliya Bekova,Almaty,2,1,2,Daniyar,In-store,Completed,355,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+201,2026-07-22,2026-07-22T14:39:00,2026-07-22T14:46:00,7,63,Aliya Bekova,Almaty,2,1,2,Daniyar,In-store,Completed,356,10,Probiotic Linex,Digestive,1,3900.0,3900.0,20,10,0,0,2027-01-03,0
+201,2026-07-22,2026-07-22T14:39:00,2026-07-22T14:46:00,7,63,Aliya Bekova,Almaty,2,1,2,Daniyar,In-store,Completed,357,3,Citramon tablets,Pain relief,2,280.0,560.0,60,20,0,0,2027-10-05,0
+202,2026-09-03,2026-09-03T14:25:00,2026-09-03T14:40:00,15,13,Amina Tulegenov,Almaty,9,1,3,Madina,In-store,Completed,358,4,Strepsils lozenges,Cold & flu,1,1450.0,1450.0,45,15,0,0,2028-04-22,0
+202,2026-09-03,2026-09-03T14:25:00,2026-09-03T14:40:00,15,13,Amina Tulegenov,Almaty,9,1,3,Madina,In-store,Completed,359,6,Ascorbic acid 1000 mg,Vitamins,2,2300.0,4600.0,70,20,0,0,2028-07-31,0
+203,2026-07-21,2026-07-21T14:59:00,2026-07-21T15:07:00,8,27,Adiya Nurgaliyev,Aktobe,1,0,2,Daniyar,In-store,Completed,360,12,Blood pressure monitor,Medical equipment,3,21500.0,64500.0,4,5,0,1,2031-01-17,0
+203,2026-07-21,2026-07-21T14:59:00,2026-07-21T15:07:00,8,27,Adiya Nurgaliyev,Aktobe,1,0,2,Daniyar,In-store,Completed,361,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+204,2026-05-30,2026-05-30T18:04:00,2026-05-30T18:16:00,12,54,Timur Nurgaliyev,Astana,3,1,2,Daniyar,In-store,Completed,362,4,Strepsils lozenges,Cold & flu,2,1450.0,2900.0,45,15,0,0,2028-04-22,0
+204,2026-05-30,2026-05-30T18:04:00,2026-05-30T18:16:00,12,54,Timur Nurgaliyev,Astana,3,1,2,Daniyar,In-store,Completed,363,5,Nasal spray Otrivin,Cold & flu,2,1890.0,3780.0,8,10,0,1,2027-01-23,0
+205,2026-07-13,2026-07-13T11:38:00,2026-07-13T11:46:00,8,18,Ayan Iskakova,Aktobe,9,1,2,Daniyar,Online,Completed,364,9,Activated charcoal,Digestive,2,250.0,500.0,90,25,0,0,2029-02-16,0
+205,2026-07-13,2026-07-13T11:38:00,2026-07-13T11:46:00,8,18,Ayan Iskakova,Aktobe,9,1,2,Daniyar,Online,Completed,365,1,Paracetamol 500 mg,Pain relief,1,320.0,320.0,139,30,0,0,2028-01-13,0
+206,2026-10-02,2026-10-02T16:58:00,2026-10-02T17:02:00,4,50,Madi Omarov,Shymkent,4,1,3,Madina,In-store,Completed,366,1,Paracetamol 500 mg,Pain relief,4,320.0,1280.0,139,30,0,0,2028-01-13,0
+206,2026-10-02,2026-10-02T16:58:00,2026-10-02T17:02:00,4,50,Madi Omarov,Shymkent,4,1,3,Madina,In-store,Completed,367,10,Probiotic Linex,Digestive,2,3900.0,7800.0,20,10,0,0,2027-01-03,0
+207,2026-07-24,2026-07-24T21:21:00,2026-07-24T21:36:00,15,19,Madi Kim,Almaty,7,1,1,Aigerim,In-store,Completed,368,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+207,2026-07-24,2026-07-24T21:21:00,2026-07-24T21:36:00,15,19,Madi Kim,Almaty,7,1,1,Aigerim,In-store,Completed,369,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+208,2026-07-20,2026-07-20T15:43:00,2026-07-20T15:52:00,9,22,Sanzhar Bekova,Shymkent,7,1,2,Daniyar,In-store,Completed,370,7,Vitamin D3 2000 IU,Vitamins,3,3200.0,9600.0,6,15,0,1,2028-11-08,0
+209,2026-02-13,2026-02-13T12:46:00,2026-02-13T12:51:00,5,14,Timur Iskakova,Aktobe,6,1,2,Daniyar,In-store,Completed,371,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+209,2026-02-13,2026-02-13T12:46:00,2026-02-13T12:51:00,5,14,Timur Iskakova,Aktobe,6,1,2,Daniyar,In-store,Completed,372,2,Ibuprofen 200 mg,Pain relief,2,540.0,1080.0,12,30,0,1,2027-06-27,0
+210,2026-06-13,2026-06-13T11:02:00,2026-06-13T11:13:00,11,5,Aruzhan Kim,Astana,8,1,4,Timur,In-store,Completed,373,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+210,2026-06-13,2026-06-13T11:02:00,2026-06-13T11:13:00,11,5,Aruzhan Kim,Astana,8,1,4,Timur,In-store,Completed,374,12,Blood pressure monitor,Medical equipment,1,21500.0,21500.0,4,5,0,1,2031-01-17,0
+211,2026-03-23,2026-03-23T14:27:00,2026-03-23T14:42:00,15,11,Asel Nurgaliyev,Astana,5,1,2,Daniyar,In-store,Completed,375,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+211,2026-03-23,2026-03-23T14:27:00,2026-03-23T14:42:00,15,11,Asel Nurgaliyev,Astana,5,1,2,Daniyar,In-store,Completed,376,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+212,2026-10-31,2026-10-31T15:00:00,2026-10-31T15:10:00,10,9,Kamila Abdullina,Shymkent,11,1,3,Madina,Online,Completed,377,2,Ibuprofen 200 mg,Pain relief,2,540.0,1080.0,12,30,0,1,2027-06-27,0
+213,2026-10-02,2026-10-02T13:20:00,2026-10-02T13:25:00,5,5,Aruzhan Kim,Astana,8,1,3,Madina,In-store,Completed,378,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+213,2026-10-02,2026-10-02T13:20:00,2026-10-02T13:25:00,5,5,Aruzhan Kim,Astana,8,1,3,Madina,In-store,Completed,379,10,Probiotic Linex,Digestive,1,3900.0,3900.0,20,10,0,0,2027-01-03,0
+213,2026-10-02,2026-10-02T13:20:00,2026-10-02T13:25:00,5,5,Aruzhan Kim,Astana,8,1,3,Madina,In-store,Completed,380,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+213,2026-10-02,2026-10-02T13:20:00,2026-10-02T13:25:00,5,5,Aruzhan Kim,Astana,8,1,3,Madina,In-store,Completed,381,13,Amoxicillin 500 mg,Prescription,1,1850.0,1850.0,35,15,0,0,2027-11-24,1
+214,2026-06-02,2026-06-02T20:37:00,2026-06-02T20:41:00,4,6,Aigerim Kassymov,Aktobe,9,1,1,Aigerim,In-store,Completed,382,12,Blood pressure monitor,Medical equipment,1,21500.0,21500.0,4,5,0,1,2031-01-17,0
+215,2026-07-18,2026-07-18T15:08:00,2026-07-18T15:16:00,8,19,Madi Kim,Almaty,7,1,2,Daniyar,In-store,Completed,383,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+215,2026-07-18,2026-07-18T15:08:00,2026-07-18T15:16:00,8,19,Madi Kim,Almaty,7,1,2,Daniyar,In-store,Completed,384,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+215,2026-07-18,2026-07-18T15:08:00,2026-07-18T15:16:00,8,19,Madi Kim,Almaty,7,1,2,Daniyar,In-store,Completed,385,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+216,2026-01-28,2026-01-28T19:00:00,2026-01-28T19:08:00,8,9,Kamila Abdullina,Shymkent,11,1,2,Daniyar,In-store,Completed,386,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+216,2026-01-28,2026-01-28T19:00:00,2026-01-28T19:08:00,8,9,Kamila Abdullina,Shymkent,11,1,2,Daniyar,In-store,Completed,387,11,Digital thermometer,Medical equipment,2,4200.0,8400.0,18,5,0,0,2029-05-27,0
+217,2026-08-16,2026-08-16T15:05:00,2026-08-16T15:13:00,8,54,Timur Nurgaliyev,Astana,3,1,1,Aigerim,In-store,Completed,388,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+218,2026-08-23,2026-08-23T16:49:00,2026-08-23T17:00:00,11,24,Madi Nurgaliyev,Almaty,7,1,1,Aigerim,In-store,Completed,389,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+218,2026-08-23,2026-08-23T16:49:00,2026-08-23T17:00:00,11,24,Madi Nurgaliyev,Almaty,7,1,1,Aigerim,In-store,Completed,390,6,Ascorbic acid 1000 mg,Vitamins,2,2300.0,4600.0,70,20,0,0,2028-07-31,0
+218,2026-08-23,2026-08-23T16:49:00,2026-08-23T17:00:00,11,24,Madi Nurgaliyev,Almaty,7,1,1,Aigerim,In-store,Completed,391,9,Activated charcoal,Digestive,1,250.0,250.0,90,25,0,0,2029-02-16,0
+219,2026-08-06,2026-08-06T11:53:00,2026-08-06T12:02:00,9,11,Asel Nurgaliyev,Astana,5,1,4,Timur,In-store,Completed,392,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+220,2026-03-02,2026-03-02T18:15:00,2026-03-02T18:20:00,5,46,Daniyar Omarov,Karaganda,1,0,3,Madina,Online,Completed,393,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+220,2026-03-02,2026-03-02T18:15:00,2026-03-02T18:20:00,5,46,Daniyar Omarov,Karaganda,1,0,3,Madina,Online,Completed,394,3,Citramon tablets,Pain relief,2,280.0,560.0,60,20,0,0,2027-10-05,0
+221,2026-04-16,2026-04-16T18:36:00,2026-04-16T18:42:00,6,13,Amina Tulegenov,Almaty,9,1,2,Daniyar,In-store,Completed,395,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+221,2026-04-16,2026-04-16T18:36:00,2026-04-16T18:42:00,6,13,Amina Tulegenov,Almaty,9,1,2,Daniyar,In-store,Completed,396,10,Probiotic Linex,Digestive,2,3900.0,7800.0,20,10,0,0,2027-01-03,0
+222,2026-02-18,2026-02-18T12:48:00,2026-02-18T12:59:00,11,70,Aliya Akhmetova,Shymkent,3,1,4,Timur,Online,Completed,397,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+223,2026-06-14,2026-06-14T18:48:00,2026-06-14T19:00:00,12,18,Ayan Iskakova,Aktobe,9,1,1,Aigerim,In-store,Completed,398,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+223,2026-06-14,2026-06-14T18:48:00,2026-06-14T19:00:00,12,18,Ayan Iskakova,Aktobe,9,1,1,Aigerim,In-store,Completed,399,8,Omega-3 capsules,Vitamins,2,5400.0,10800.0,28,10,0,0,2027-02-07,0
+224,2026-02-17,2026-02-17T15:47:00,2026-02-17T15:53:00,6,72,Dana Abdullina,Aktobe,3,1,2,Daniyar,Online,Completed,400,1,Paracetamol 500 mg,Pain relief,2,320.0,640.0,139,30,0,0,2028-01-13,0
+225,2026-02-17,2026-02-17T17:29:00,2026-02-17T17:38:00,9,41,Amina Tulegenov,Karaganda,1,0,4,Timur,Online,Completed,401,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+225,2026-02-17,2026-02-17T17:29:00,2026-02-17T17:38:00,9,41,Amina Tulegenov,Karaganda,1,0,4,Timur,Online,Completed,402,4,Strepsils lozenges,Cold & flu,1,1450.0,1450.0,45,15,0,0,2028-04-22,0
+226,2026-05-26,2026-05-26T14:36:00,2026-05-26T14:40:00,4,61,Islam Akhmetova,Shymkent,3,1,3,Madina,Online,Completed,403,1,Paracetamol 500 mg,Pain relief,2,320.0,640.0,139,30,0,0,2028-01-13,0
+226,2026-05-26,2026-05-26T14:36:00,2026-05-26T14:40:00,4,61,Islam Akhmetova,Shymkent,3,1,3,Madina,Online,Completed,404,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+226,2026-05-26,2026-05-26T14:36:00,2026-05-26T14:40:00,4,61,Islam Akhmetova,Shymkent,3,1,3,Madina,Online,Completed,405,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+227,2026-03-22,2026-03-22T15:00:00,2026-03-22T15:16:00,16,19,Madi Kim,Almaty,7,1,4,Timur,Online,Completed,406,5,Nasal spray Otrivin,Cold & flu,1,1890.0,1890.0,8,10,0,1,2027-01-23,0
+227,2026-03-22,2026-03-22T15:00:00,2026-03-22T15:16:00,16,19,Madi Kim,Almaty,7,1,4,Timur,Online,Completed,407,3,Citramon tablets,Pain relief,1,280.0,280.0,60,20,0,0,2027-10-05,0
+227,2026-03-22,2026-03-22T15:00:00,2026-03-22T15:16:00,16,19,Madi Kim,Almaty,7,1,4,Timur,Online,Completed,408,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+228,2026-11-29,2026-11-29T12:25:00,2026-11-29T12:34:00,9,45,Asel Kim,Shymkent,4,1,3,Madina,In-store,Completed,409,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+229,2026-09-02,2026-09-02T11:37:00,2026-09-02T11:42:00,5,39,Dias Kim,Astana,6,1,1,Aigerim,In-store,Completed,410,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+229,2026-09-02,2026-09-02T11:37:00,2026-09-02T11:42:00,5,39,Dias Kim,Astana,6,1,1,Aigerim,In-store,Completed,411,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+229,2026-09-02,2026-09-02T11:37:00,2026-09-02T11:42:00,5,39,Dias Kim,Astana,6,1,1,Aigerim,In-store,Completed,412,12,Blood pressure monitor,Medical equipment,2,21500.0,43000.0,4,5,0,1,2031-01-17,0
+230,2026-02-22,2026-02-22T11:23:00,2026-02-22T11:36:00,13,6,Aigerim Kassymov,Aktobe,9,1,3,Madina,In-store,Completed,413,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+231,2026-09-29,2026-09-29T16:39:00,2026-09-29T16:48:00,9,20,Aigerim Nurgaliyev,Almaty,4,1,3,Madina,In-store,Completed,414,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+232,2026-08-15,2026-08-15T19:05:00,2026-08-15T19:18:00,13,7,Aruzhan Kassymov,Astana,4,1,1,Aigerim,In-store,Completed,415,7,Vitamin D3 2000 IU,Vitamins,2,3200.0,6400.0,6,15,0,1,2028-11-08,0
+232,2026-08-15,2026-08-15T19:05:00,2026-08-15T19:18:00,13,7,Aruzhan Kassymov,Astana,4,1,1,Aigerim,In-store,Completed,416,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
+233,2026-11-27,2026-11-27T11:35:00,2026-11-27T11:44:00,9,44,Alikhan Kassymov,Shymkent,3,1,1,Aigerim,Online,Completed,417,14,Omeprazole 20 mg,Prescription,1,1200.0,1200.0,22,15,0,0,2026-12-24,1
+234,2026-09-23,2026-09-23T16:12:00,2026-09-23T16:23:00,11,13,Amina Tulegenov,Almaty,9,1,1,Aigerim,Online,Completed,418,8,Omega-3 capsules,Vitamins,1,5400.0,5400.0,28,10,0,0,2027-02-07,0
+234,2026-09-23,2026-09-23T16:12:00,2026-09-23T16:23:00,11,13,Amina Tulegenov,Almaty,9,1,1,Aigerim,Online,Completed,419,7,Vitamin D3 2000 IU,Vitamins,1,3200.0,3200.0,6,15,0,1,2028-11-08,0
+234,2026-09-23,2026-09-23T16:12:00,2026-09-23T16:23:00,11,13,Amina Tulegenov,Almaty,9,1,1,Aigerim,Online,Completed,420,2,Ibuprofen 200 mg,Pain relief,1,540.0,540.0,12,30,0,1,2027-06-27,0
+234,2026-09-23,2026-09-23T16:12:00,2026-09-23T16:23:00,11,13,Amina Tulegenov,Almaty,9,1,1,Aigerim,Online,Completed,421,4,Strepsils lozenges,Cold & flu,3,1450.0,4350.0,45,15,0,0,2028-04-22,0
+235,2026-07-04,2026-07-04T20:08:00,2026-07-04T20:15:00,7,60,Ayan Tulegenov,Astana,3,1,2,Daniyar,In-store,Completed,422,8,Omega-3 capsules,Vitamins,3,5400.0,16200.0,28,10,0,0,2027-02-07,0
+236,2026-02-07,2026-02-07T09:04:00,2026-02-07T09:06:00,2,10,Aruzhan Omarov,Karaganda,4,1,4,Timur,Online,Completed,423,5,Nasal spray Otrivin,Cold & flu,2,1890.0,3780.0,8,10,0,1,2027-01-23,0
+236,2026-02-07,2026-02-07T09:04:00,2026-02-07T09:06:00,2,10,Aruzhan Omarov,Karaganda,4,1,4,Timur,Online,Completed,424,11,Digital thermometer,Medical equipment,2,4200.0,8400.0,18,5,0,0,2029-05-27,0
+237,2026-08-05,2026-08-05T17:05:00,2026-08-05T17:14:00,9,24,Madi Nurgaliyev,Almaty,7,1,1,Aigerim,In-store,Completed,425,4,Strepsils lozenges,Cold & flu,3,1450.0,4350.0,45,15,0,0,2028-04-22,0
+238,2026-03-21,2026-03-21T16:25:00,2026-03-21T16:34:00,9,50,Madi Omarov,Shymkent,4,1,3,Madina,In-store,Completed,426,7,Vitamin D3 2000 IU,Vitamins,2,3200.0,6400.0,6,15,0,1,2028-11-08,0
+239,2026-05-03,2026-05-03T11:05:00,2026-05-03T11:19:00,14,6,Aigerim Kassymov,Aktobe,9,1,3,Madina,In-store,Completed,427,11,Digital thermometer,Medical equipment,1,4200.0,4200.0,18,5,0,0,2029-05-27,0
+239,2026-05-03,2026-05-03T11:05:00,2026-05-03T11:19:00,14,6,Aigerim Kassymov,Aktobe,9,1,3,Madina,In-store,Completed,428,12,Blood pressure monitor,Medical equipment,1,21500.0,21500.0,4,5,0,1,2031-01-17,0
+240,2026-03-12,2026-03-12T17:10:00,2026-03-12T17:18:00,8,16,Islam Kim,Karaganda,6,1,2,Daniyar,Online,Completed,429,6,Ascorbic acid 1000 mg,Vitamins,1,2300.0,2300.0,70,20,0,0,2028-07-31,0
